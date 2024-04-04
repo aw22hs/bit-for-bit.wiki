@@ -4,7 +4,7 @@
 #### Dokumentation
 - [Projektvision](/Dokument/Projektvision)
 - Arkitektur och systemdesgin
-- [Kravspecifikation](Dokument/Kravspecifikation)
+- [Kravspecifikation](Kravspecifikation)
 - Ordlista
 
 #### Testning
