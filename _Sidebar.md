@@ -12,7 +12,7 @@
 - Testrapport 1
 
 #### Sprint Backlogs
-- [Iteration 0](Sprints/Iteration-0)
+- [Iteration 0](Iteration-0)
 
 
 ### Applikationen
