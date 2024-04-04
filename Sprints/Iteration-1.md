@@ -8,8 +8,8 @@ Under förra veckan gjorde jag grundarbete och pratade med min kund. Jag satte i
 |----------------------------------------------------|-----------------------|-----------------------------------|-------------|-------------|
 | Standup | | | 1 |  |
 | Initiera projekt | | | 1 | 4 |
-| Skapa projektvision | | | 1 |  |
-| Skriva kravspecifikation | | | 1 |  |
+| Skapa projektvision | | | 1 | 1 |
+| Skriva kravspecifikation | | | 1 | 1 |
 | Skapa issues i Gitlab | | | 1 | 1 |
 | Skapa Wiki | | | 1 | 2 |
 | Brainstorming med studiekamrater | | | 4 | 2 |
@@ -17,6 +17,6 @@ Under förra veckan gjorde jag grundarbete och pratade med min kund. Jag satte i
 | Designa struktur | | | 2 | 2 |
 | Lägga till pussel | #3 | | 2 | 1 |
 | Skapa sprint backlog | | | 1 |  |
-| | | Total tid denna iteration | 16 | 13 |
+| | | Total tid denna iteration | 16 | 15 |
 | | | Ackumulerad tid i projektet | | 11 | 
-| | | Tid totalt i projektet | | 24 |
+| | | Tid totalt i projektet | | 26 |
