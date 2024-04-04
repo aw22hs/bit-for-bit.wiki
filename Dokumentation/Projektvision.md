@@ -40,8 +40,7 @@ På marknaden finns det idag ett fåtal tjänster som främst tillhandahåller e
 * Användaren ska kunna lägga till vänner och se vilka pussel vännerna äger
 * Användaren ska kunna välja vilka pussel som är privata och vilka som är synliga för vänner
 * Användaren ska kunna välja att göra sin pussel tillgängliga för andra användare på en öppen marknad
-* Användaren ska kunna skicka meddelanden till sina vänner
-* Användaren ska kunna trycka på en knapp för att signalera till sin vän att hen vill låna sin väns pussel
+* Användaren ska kunna signalera till sin vän att hen vill låna sin väns pussel
 
 ### Teknik 
 * React och CSS - frontend
