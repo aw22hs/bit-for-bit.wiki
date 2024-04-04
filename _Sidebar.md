@@ -2,7 +2,7 @@
 
 ---
 #### Dokumentation
-- [Projektvision](/Dokument/Projektvision)
+- [Projektvision](Projektvision)
 - Arkitektur och systemdesgin
 - [Kravspecifikation](Kravspecifikation)
 - Ordlista
