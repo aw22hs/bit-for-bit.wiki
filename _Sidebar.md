@@ -8,14 +8,11 @@
 - Ordlista
 
 #### Testning
-- [Testspecifikation](Testning/Testspecifikation)
-- [Testrapport 1](Testning/Testrapport 1) - Iteration 2 och 3
-- [Testrapport 2](Testning/Testrapport 2) - Iteration 7.1
-- [Testrapport 3](Testning/Testrapport 3) - Iteration 7.2
+- Testspecifikation
+- Testrapport 1
 
 #### Sprint Backlogs
-- [Iteration -1](/Sprints/Iteration minus 1)
-- [Iteration 0](/Sprints/Iteration 0)
+- [Iteration 0](/Sprints/Iteration-0)
 
 
 ### Applikationen
