@@ -16,7 +16,7 @@ Under förra veckan gjorde jag grundarbete och pratade med min kund. Jag satte i
 | Skapa inloggningsmöjlighet | #2 | | 1 | 1 |
 | Designa struktur | | | 2 | 2 |
 | Lägga till pussel | #3 | | 2 | 1 |
-| Skapa sprint backlog | | | 1 |  |
-| | | Total tid denna iteration | 16 | 15 |
+| Skapa sprint backlog | | | 1 | 1 |
+| | | Total tid denna iteration | 16 | 16 |
 | | | Ackumulerad tid i projektet | | 11 | 
-| | | Tid totalt i projektet | | 26 |
+| | | Tid totalt i projektet | | 27 |
