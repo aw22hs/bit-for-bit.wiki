@@ -13,6 +13,8 @@ Under förra veckan gjorde jag grundarbete och pratade med min kund. Jag satte i
 | Skapa issues i Gitlab | | | 1 | 1 |
 | Skapa Wiki | | | 1 | 2 |
 | Brainstorming med studiekamrater | | | 4 | 2 |
+[API_1dv027.postman_collection.json](https://github.com/aw22hs/bit-for-bit/files/14882579/API_1dv027.postman_collection.json)
+
 | Skapa inloggningsmöjlighet | #2 | | 1 | 1 |
 | Designa struktur | | | 2 | 2 |
 | Lägga till pussel | #3 | | 2 | 1 |
