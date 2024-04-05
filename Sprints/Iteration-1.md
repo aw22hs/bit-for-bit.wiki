@@ -20,3 +20,5 @@ Under förra veckan gjorde jag grundarbete och pratade med min kund. Jag satte i
 | | | Total tid denna iteration | 16 | 16 |
 | | | Ackumulerad tid i projektet | | 11 | 
 | | | Tid totalt i projektet | | 27 |
+
+[Postman](API_1dv027.postman_collection.json)
