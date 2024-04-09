@@ -15,6 +15,6 @@ Under föregående vecka började jag med själv kodandet av backend. Jag utgick
 | Uppdatera pusselinformation | #16 #8 | | 2 |  |
 | Skapa tester | | | 6 |  |
 | Skapa sprint backlog | | | 1 | 2 |
-| | | Total tid denna iteration | 20 |  |
+| | | Total tid denna iteration | 20 | 2 |
 | | | Ackumulerad tid i projektet | | 11 | 
 | | | Tid totalt i projektet | | 33 |
