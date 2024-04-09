@@ -6,19 +6,19 @@ Under förra veckan gjorde jag grundarbete och pratade med min kund. Jag satte i
 
 | Uppgift                                            | Krav                  | Teststatus                        | Skattad tid | Verklig tid |
 |----------------------------------------------------|-----------------------|-----------------------------------|-------------|-------------|
-| Standup | | | 1 |  |
+| Standup | | | 1 | 1 |
+| Handledning | | | | 1 |
 | Initiera projekt | | | 1 | 4 |
 | Skapa projektvision | | | 1 | 1 |
 | Skriva kravspecifikation | | | 1 | 1 |
 | Skapa issues i Gitlab | | | 1 | 1 |
 | Skapa Wiki | | | 1 | 2 |
-| Brainstorming med studiekamrater | | | 4 | 2 |
+| Brainstorming med studiekamrater | | | 4 | 3 |
 | Skapa inloggningsmöjlighet | #2 | | 1 | 1 |
 | Designa struktur | | | 2 | 2 |
 | Lägga till pussel | #3 | | 2 | 1 |
+| Skapa tester | | | | 3 |
 | Skapa sprint backlog | | | 1 | 1 |
-| | | Total tid denna iteration | 16 | 16 |
+| | | Total tid denna iteration | 16 | 22 |
 | | | Ackumulerad tid i projektet | | 11 | 
-| | | Tid totalt i projektet | | 27 |
-
-[Postman](API_1dv027.postman_collection.json)
+| | | Tid totalt i projektet | | 33 |
