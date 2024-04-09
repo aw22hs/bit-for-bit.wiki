@@ -14,7 +14,7 @@ Under förra veckan gjorde jag grundarbete och pratade med min kund. Jag satte i
 | Skapa issues i Gitlab | | | 1 | 1 |
 | Skapa Wiki | | | 1 | 2 |
 | Brainstorming med studiekamrater | | | 4 | 3 |
-| Skapa inloggningsmöjlighet | #2 | | 1 | 1 |
+| Skapa inloggningsmöjlighet | #2 | 13 ✅ | 1 | 1 |
 | Designa struktur | | | 2 | 2 |
 | Lägga till pussel | #3 | | 2 | 1 |
 | Skapa tester | | | | 3 |
