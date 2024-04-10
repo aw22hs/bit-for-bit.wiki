@@ -8,13 +8,14 @@ Under föregående vecka började jag med själv kodandet av backend. Jag utgick
 |----------------------------------------------------|-----------------------|-----------------------------------|-------------|-------------|
 | Standup | | | 1 |  |
 | Handledning | | | 1 |  |
-| Brainstorming med studiekamrater | | | 2 |  |
-| Lägga till pussel | #3 #22 #5 | | 5 |  |
+| Brainstorming med studiekamrater | | | 2 | 1 |
+| Lägga till pussel | #3 #22 #5 | | 5 | 3 |
 | Visa alla pussel | #9 | | 1 |  |
-| Ta bort pussel | #15 | | 1 |  |
+| Hämta ett pussel | #9 | | | 2 |
+| Ta bort pussel | #15 | | 1 | 1 |
 | Uppdatera pusselinformation | #16 #8 | | 2 |  |
 | Skapa tester | | | 6 |  |
 | Skapa sprint backlog | | | 1 | 2 |
-| | | Total tid denna iteration | 20 | 2 |
+| | | Total tid denna iteration | 20 | 9 |
 | | | Ackumulerad tid i projektet | | 33 | 
-| | | Tid totalt i projektet | | 35 |
+| | | Tid totalt i projektet | | 42 |
