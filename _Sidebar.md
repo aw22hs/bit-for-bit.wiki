@@ -21,5 +21,3 @@
 - Källkod
 - Körbar version av applikationen
 - Demonstrationsfilm
-
-_Editera denna meny genom att klicka på "[Edit siderbar](_sidebar/edit)"_
