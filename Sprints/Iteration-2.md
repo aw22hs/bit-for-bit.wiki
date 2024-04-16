@@ -9,7 +9,7 @@ Under föregående vecka började jag med själv kodandet av backend. Jag utgick
 | Standup | | | 1 | 1 |
 | Handledning | | | 1 | 1 |
 | Brainstorming med studiekamrater | | | 2 | 2 |
-| Lägga till pussel | #3 #22 #5 | | 5 | 7 |
+| Lägga till pussel | #3 #22 #5 | 20 ✅ | 5 | 7 |
 | Visa alla pussel | #9 | | 1 | 1 |
 | Hämta ett pussel | #9 | | | 2 |
 | Ta bort pussel | #15 | | 1 | 1 |
