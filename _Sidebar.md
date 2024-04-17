@@ -7,6 +7,9 @@
 - [Kravspecifikation](Kravspecifikation)
 - Ordlista
 
+#### Leveranser till kund
+- [Delleverans 1](Delleverans-1)
+
 #### Testning
 - Testspecifikation
 - [Testrapport 1](testrapport-1)
