@@ -2,8 +2,8 @@ Leveransen skedde via Google Meets den 17 april kl 18.30-18.55. Närvarande vid 
 
 Jag började med att visa hur långt jag hade kommit med produkten. Då jag främst har jobbat med funktionaliteten bad jag Ellen ha överseende med designen. Därefter visade jag mina skisser på layouten.
 
-![Bild 1](/Bilder/IMG_3396.jpeg)
-![Bild 2](/Bilder/IMG_3397.jpeg)
+![Bild 1](IMG_3396.jpeg)
+![Bild 2](IMG_3397.jpeg)
 
 ### Ellens synpunkter
 - Nöjd med lösningen hittills
