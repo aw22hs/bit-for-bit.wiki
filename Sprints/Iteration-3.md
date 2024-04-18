@@ -9,7 +9,7 @@ Under föregående iteration fortsatte jag arbeta med backend. Jag försökte f�
 | Standup | | | 1 |  |
 | Handledning | | | 1 |  |
 | Brainstorming med studiekamrater | | | 2 |  |
-| Lägga till pussel | #3 #22 #5 | | 4 | 1 |
+| Lägga till pussel | #3 #22 #5 | | 4 | 4 |
 | Visa alla pussel | #9 | | 2 | 7 |
 | Hämta ett pussel | #9 | | 2 | 2 |
 | Ta bort pussel | #15 | | 1 |  |
@@ -20,6 +20,6 @@ Under föregående iteration fortsatte jag arbeta med backend. Jag försökte f�
 | Initiera React projekt | | |  | 2 |
 | Logga in | #2 | |  | 1 |
 | Skapa sprint backlog | | | 1 | 1 |
-| | | Total tid denna iteration | 20 | 16 |
+| | | Total tid denna iteration | 20 | 19 |
 | | | Ackumulerad tid i projektet | | 53 | 
-| | | Tid totalt i projektet | | 69 |
+| | | Tid totalt i projektet | | 72 |
