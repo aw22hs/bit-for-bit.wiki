@@ -6,10 +6,10 @@ Under föregående iteration fortsatte jag arbeta med backend. Jag försökte f�
 
 | Uppgift                                            | Krav                  | Teststatus                        | Skattad tid | Verklig tid |
 |----------------------------------------------------|-----------------------|-----------------------------------|-------------|-------------|
-| Standup | | | 1 |  |
-| Handledning | | | 1 |  |
-| Brainstorming med studiekamrater | | | 2 |  |
-| Lägga till pussel | #3 #22 #5 | | 4 | 4 |
+| Standup | | | 1 | 2 |
+| Handledning | | | 1 | 1 |
+| Brainstorming med studiekamrater | | | 2 | 1 |
+| Lägga till pussel | #3 #22 #5 | | 4 | 5 |
 | Visa alla pussel | #9 | | 2 | 7 |
 | Hämta ett pussel | #9 | | 2 | 2 |
 | Ta bort pussel | #15 | | 1 |  |
@@ -19,7 +19,8 @@ Under föregående iteration fortsatte jag arbeta med backend. Jag försökte f�
 | Delleverans till kund | | | 1 | 1 |
 | Initiera React projekt | | |  | 2 |
 | Logga in | #2 | |  | 1 |
+| Driftsättning | | |  | 1 |
 | Skapa sprint backlog | | | 1 | 1 |
-| | | Total tid denna iteration | 20 | 19 |
+| | | Total tid denna iteration | 20 | 26 |
 | | | Ackumulerad tid i projektet | | 53 | 
-| | | Tid totalt i projektet | | 72 |
+| | | Tid totalt i projektet | | 79 |
