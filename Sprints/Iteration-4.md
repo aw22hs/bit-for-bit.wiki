@@ -7,13 +7,13 @@ Under föregående iteration kom jag igång med min frontend. Det tog längre ä
 | Uppgift                                            | Krav                  | Teststatus                        | Skattad tid | Verklig tid |
 |----------------------------------------------------|-----------------------|-----------------------------------|-------------|-------------|
 | Brainstorming med studiekamrater | | | 2 |  |
-| Lägga till pussel | #3 #22 #5 | | 1 |  |
+| Lägga till pussel | #3 #22 #5 | | 1 | 1 |
 | Hämta ett pussel | #9 | | 2 |  |
-| Ta bort pussel | #15 | | 1 |  |
-| Uppdatera pusselinformation | #16 #8 | | 5 |  |
+| Ta bort pussel | #15 | | 1 | 1 |
+| Uppdatera pusselinformation | #16 #8 | | 5 | 3 |
 | Skapa tester | | | 5 |  |
-| Driftsättning frontend | | | 3 |  |
+| Driftsättning | | | 3 | 5 |
 | Skapa sprint backlog | | | 1 | 1 |
-| | | Total tid denna iteration | 20 | 1 |
+| | | Total tid denna iteration | 20 | 11 |
 | | | Ackumulerad tid i projektet | | 79 | 
-| | | Tid totalt i projektet | | 80 |
+| | | Tid totalt i projektet | | 90 |
