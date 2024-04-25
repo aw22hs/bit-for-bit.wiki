@@ -10,7 +10,7 @@ Under föregående iteration kom jag igång med min frontend. Det tog längre ä
 | Lägga till pussel | #3 #22 #5 | | 1 | 1 |
 | Hämta ett pussel | #9 | | 2 |  |
 | Ta bort pussel | #15 | | 1 | 1 |
-| Uppdatera pusselinformation | #16 #8 | | 5 | 3 |
+| Uppdatera pusselinformation | #16 #8 | | 5 | 5 |
 | Skapa tester | | | 5 |  |
 | Driftsättning | | | 3 | 5 |
 | Skapa sprint backlog | | | 1 | 1 |
