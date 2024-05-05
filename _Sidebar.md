@@ -22,6 +22,7 @@
 
 #### Leveranser till kund
 - [Delleverans 1](Delleverans-1)
+- [Delleverans 2](Delleverans-2)
 
 ### Applikationen
 - Källkod
