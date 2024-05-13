@@ -64,7 +64,7 @@ En ny fil med Postman-tester finns tillgänglig [här](https://github.com/aw22hs
 | TC2.3.0  | 1/OK | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    |
 | TC3.1.0  | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 1/OK |
 | TC4.1.0  | 0    | 1/OK | 0    | 0    | 0    | 1/OK | 0    | 0    | 1/OK | 0    |
-| TC4.2.0  | 0    | 1/OK | 0    | 0    | 0    | 1/OK | 0    | 0    | 1/OK | 0    |
+| TC4.2.0  | 0    | 1/OK | 1/OK | 0    | 0    | 1/OK | 0    | 0    | 1/OK | 0    |
 | TC4.3.0  | 0    | 1/OK | 0    | 0    | 0    | 0    | 0    | 0    | 1/OK | 0    |
 | TC4.4.0  | 0    | 1/OK | 0    | 0    | 0    | 0    | 0    | 0    | 1/OK | 0    |
 | TC4.5.0  | 0    | 1/OK | 0    | 0    | 0    | 1/OK | 0    | 0    | 1/OK | 0    |
@@ -90,9 +90,12 @@ En ny fil med Postman-tester finns tillgänglig [här](https://github.com/aw22hs
 | TC4.25.0 | 0    | 1/OK | 0    | 0    | 0    | 0    | 0    | 0    | 1/OK | 0    |
 | TC4.26.0 | 0    | 1/OK | 0    | 0    | 0    | 1/OK | 0    | 0    | 1/OK | 0    |
 | TC4.27.0 | 0    | 1/OK | 0    | 0    | 0    | 0    | 0    | 0    | 1/OK | 0    |
-| TC4.28.0 | 0    | 1/OK | 0    | 0    | 0    | 1/OK | 0    | 0    | 1/OK | 0    |
+| TC4.28.0 | 0    | 1/OK | 0    | 1/OK | 0    | 1/OK | 0    | 0    | 1/OK | 0    |
 | TC4.29.0 | 0    | 1/OK | 0    | 0    | 0    | 0    | 0    | 0    | 1/OK | 0    |
 | TC4.30.0 | 0    | 1/OK | 0    | 0    | 0    | 0    | 0    | 0    | 1/OK | 0    |
+| TC5.1.0  | 0    | 0    | 0    | 0    | 0    | 0    | 1/OK | 0    | 0    | 0    |
+| TC6.1.0  | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 1/OK | 0    | 0    |
+
 
 # TC1.1.0 Skapa ett nytt användarkonto  
 Issue #2 - Användaren ska kunna skapa ett användarkonto och logga in
@@ -494,6 +497,7 @@ Detta testfall syftar till att verifiera att användaren framgångsrikt kan läg
 # TC4.2.0 Lägga till pussel med bild
 
 Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue #5 - Användaren ska kunna lägga upp egna bilder på pusslet  
 Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
 Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
@@ -1472,6 +1476,7 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anv�
 # TC4.28.0 Lägga till pussel som är utlånat
 
 Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue #6 - Användaren ska kunna ange att ett pussel är utlånat
 Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel
 Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
@@ -1576,3 +1581,85 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anv�
 
 - Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
 - Testet genomfört med angiven titel: "Pussel 12"
+
+---
+&nbsp;  
+# TC5.1.0 Ta bort pussel
+
+Issue #15 - Användaren ska kunna ta bort pussel från sina ägda pussel  
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att användaren kan ta bort ett registrerat pussel.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida. Användaren har registrerat ett eller flera pussel som syns i listan med pussel.
+
+**Steg:**
+
+1. Klicka på det pussel som ska raderas.
+2. Klicka på knappen "Ändra".
+3. Klicka på knappen "Radera pussel".
+
+**Förväntade resultat:**
+
+- När användaren klickar på pusslet som ska tas bort omdirigeras användaren till vyn som visar mer information om det enskilda pusslet samt två knappar; "Visa alla pussel" och "Ändra".
+- När användaren klickar på knappen "Ändra" omdirigeras användaren till pusselformuläret där det är möjligt att ändra uppgifter om pusslet. Längst ner visas tre knappar; "Spara", "Radera pussel" och "Tillbaka".
+- När användaren klickar på knappen "Radera pussel" omdirigeras användaren till sin profilsida och det raderade pusslet är borttaget ur listan med pussel.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Titel på raderat pussel: "Pussel 5"
+
+---
+&nbsp;  
+# TC6.1.0 Ändra information om pussel
+
+Issue #16 - Användare ska kunna ändra information om pusslet efter att det har sparats på användarens profil  
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att användaren kan uppdatera information om ett pussel som redan har registrerats.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida. Användaren har registrerat ett eller flera pussel som syns i listan med pussel.
+
+**Steg:**
+
+1. Klicka på det pussel där information ska uppdateras.
+2. Klicka på knappen "Ändra".
+3. Fyll i de fält som ska ändras med ny information.
+4. Klicka på "Spara"
+
+**Förväntade resultat:**
+
+- När användaren klickar på pusslet som ska uppdateras omdirigeras användaren till vyn som visar mer information om det enskilda pusslet samt två knappar; "Visa alla pussel" och "Ändra".
+- När användaren klickar på knappen "Ändra" omdirigeras användaren till pusselformuläret där det är möjligt att ändra uppgifter om pusslet. Längst ner visas tre knappar; "Spara", "Radera pussel" och "Tillbaka".
+- När användaren har fyllt i all önskad information om pusslet och klickar på knappen "Spara" omdirigeras användaren åter till vyn som visar mer information om det enskilda pusslet.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Titel på uppdaterat pussel: "Pussel 7"
+- Uppdaterade uppgifter:
+  - Tillagd bild
+  - Titel: Skidåkning
+  - Antal bitar: 1000
+  - Antal saknade bitar: 2
+  - Bredd: 40
+  - Höjd: 30
+  - Tillverkare: Schmidt Puzzle
+  - Senast lagt: 2024-05-12
+  - Förvaras i/på: Garderoben
+  - Privat anteckning: Lite dålig kvalitet på bitarna.
+  - Delad anteckning: Jättefint motiv!
+  - Utlånat till: Ellen
