@@ -1,4 +1,52 @@
 **Datum:** 2023-05-13  
+
+## **Tester i Postman**
+Då applikationens backend har utvecklats i takt med att frontenden har utvecklats har det skett en del ändringar i Postman-testerna. Vissa tester har tillkommit och andra har fallit bort. Även vissa av de befintliga testerna har uppdaterats, t ex i form av nya förväntade svarsmeddelanden.  
+En ny fil med Postman-tester finns tillgänglig [här](https://github.com/aw22hs/bit-for-bit-backend/blob/main/tests/iteration-7.postman_collection.json). Dessa testsviter finns dokumenterade i Postman (antal tester per testsvit anges inom parantes):  
+- Create user (2)
+- Create user with existing username (2)
+- Create user without username (2)
+- Create user with too long username (2)
+- Create user with username that has non-allowed characters (2)
+- Create user without password (2)
+- **Create user with mismatching passwords (2)** (NY!)
+- Create user with too short password (2)
+- Create user with too long password (2)
+- Login user (2)
+- Login without username (2)
+- Login without password (2)
+- Login with wrong password (2)
+- Login with non-existing username (2)
+- ~~Delete user~~ (Borttaget)
+- Add puzzle (3)
+- Add puzzle - title missing (3)
+- Add puzzle - title too long (3)
+- Add puzzle - too few pieces (3)
+- Add puzzle - too many pieces (3)
+- Add puzzle - pieces contain non-numbers (3)
+- Add puzzle - sizeWidth missing (3)
+- Add puzzle - sizeWidth too large (3)
+- Add puzzle - sizeWidth too small (3)
+- Add puzzle - sizeHeight missing (3)
+- Add puzzle - sizeHeight too large (3)
+- Add puzzle - sizeHeight too small (3)
+- Add puzzle - manufacturer missing (3)
+- Add puzzle - manufacturer too long (3)
+- ~~Add puzzle - manufacturer contains forbidden characters~~(Borttaget)
+- Add puzzle - lastPlayed includes letters (3)
+- Add puzzle - location missing (3)
+- Add puzzle - location too long (3)
+- ~~Add puzzle - location contains forbidden characters~~(Borttaget)
+- ~~Add puzzle - piecesNumber missing, complete false, no missing pieces~~(Borttaget)
+- **Get all puzzles (5)** (NY!)
+- **Get all puzzles - missing token (2)** (NY!)
+- **Get one puzzle (3)** (NY!)
+- **Get one puzzle - invalid puzzle ID (2)** (NY!)
+- **Update puzzle (2)** (NY!)
+- **Delete puzzle (1)** (NY!)
+
+## Manuella tester
+
 **Testmiljö:** macOS Ventura 13.6.6, Safari v17.4.1, Firefox v125.0.3, Chrome v121.0.6167.160, Node.js v20.9.0, React v18.2.0
 
 | Test    | I2   | I3   | I5   | I6   | I8   | I9   | I15  | I16  | I22  | I24  |
