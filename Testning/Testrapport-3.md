@@ -586,7 +586,7 @@ Detta testfall syftar till att verifiera att användaren framgångsrikt kan läg
 
 1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
 2. Ange en titel med 1-50 tecken i fältet "Titel*"
-3. Ange ett antal mellan 2-20 000 i fältet "Antal bitar"
+3. Ange ett tal mellan 2-20 000 i fältet "Antal bitar"
 4. Klicka på knappen "Lägg till pussel"
 
 **Förväntade resultat:**
@@ -625,9 +625,9 @@ Detta testfall syftar till att verifiera att användaren framgångsrikt kan läg
 
 1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
 2. Ange en titel med 1-50 tecken i fältet "Titel*"
-3. Ange ett antal mellan 2-20 000 i fältet "Antal bitar"
+3. Ange ett tal mellan 2-20 000 i fältet "Antal bitar"
 4. Bocka ur checkboxen "Komplett"
-5. Ange ett antal som är mindre än antal bitar i fältet "Antal saknade bitar"
+5. Ange ett tal som är mindre än antal bitar i fältet "Antal saknade bitar"
 4. Klicka på knappen "Lägg till pussel"
 
 **Förväntade resultat:**
@@ -668,9 +668,9 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anta
 
 1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
 2. Ange en titel med 1-50 tecken i fältet "Titel*"
-3. Ange ett antal mellan 2-20 000 i fältet "Antal bitar"
+3. Ange ett tal mellan 2-20 000 i fältet "Antal bitar"
 4. Bocka ur checkboxen "Komplett"
-5. Ange ett antal som är större än antalet angivna bitar (punkt 3) i fältet "Antal saknade bitar"
+5. Ange ett tal som är större än antalet angivna bitar (punkt 3) i fältet "Antal saknade bitar"
 6. Klicka på knappen "Lägg till pussel"
 
 **Förväntade resultat:**
@@ -746,7 +746,7 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anta
 
 1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
 2. Ange en titel med 1-50 tecken i fältet "Titel*"
-3. Ange ett antal mellan 2-20 000 i fältet "Antal bitar"
+3. Ange ett tal mellan 2-20 000 i fältet "Antal bitar"
 4. Bocka ur checkboxen "Komplett"
 5. Klicka på knappen "Lägg till pussel"
 
@@ -765,3 +765,264 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anta
 - Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
 - Testet genomfört med angiven titel: "Pussel 5"
 - Testet genomfört med angivet antal bitar: 1000
+
+---
+&nbsp;  
+# TC4.10.0 Lägga till pussel med icke-nummer i "Antal bitar" genererar felmeddelande
+
+Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att ett felmeddelande genereras om fältet "Antal bitar" innehåller något annat tecken än siffror.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida.
+
+**Steg:**
+
+1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
+2. Ange en titel med 1-50 tecken i fältet "Titel*"
+3. Ange 1000a i fältet "Antal bitar"
+4. Klicka på knappen "Lägg till pussel"
+
+**Förväntade resultat:**
+
+- När användaren klickar på ikonen för att lägga till pussel omdirigeras användaren till sidan för att lägga till pussel.
+- När användaren fyller i fältet "Antal bitar" visas "Komplett" med tillhörande checkbox
+- När användaren klickar på knappen "Lägg till pussel" visas felmeddelandet "Det angivna värdet för 'Antal bitar' är inte ett giltigt nummer" ovanför knappen.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Testet genomfört med angiven titel: "Pussel 5"
+
+---
+&nbsp;  
+# TC4.11.0 Lägga till pussel med icke-nummer i "Antal saknade bitar" genererar felmeddelande
+
+Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att ett felmeddelande genereras om fältet "Antal saknade bitar" innehåller något annat tecken än siffror.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida.
+
+**Steg:**
+
+1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
+2. Ange en titel med 1-50 tecken i fältet "Titel*"
+3. Ange ett tal mellan 2-20 000 i fältet "Antal bitar"
+4. Bocka ur checkboxen "Komplett"
+5. Ange "1a" i fältet "Antal saknade bitar"
+6. Klicka på knappen "Lägg till pussel"
+
+**Förväntade resultat:**
+
+- När användaren klickar på ikonen för att lägga till pussel omdirigeras användaren till sidan för att lägga till pussel.
+- När användaren fyller i fältet "Antal bitar" visas "Komplett" med tillhörande checkbox
+- När användaren klickar på knappen "Lägg till pussel" visas felmeddelandet "Det angivna värdet för 'Antal saknade bitar' är inte ett giltigt nummer" ovanför knappen.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Testet genomfört med angiven titel: "Pussel 5"
+- Testet genomfört med angivet antal bitar: 1000
+
+---
+&nbsp;  
+# TC4.12.0 Lägga till pussel med bredd och höjd
+
+Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
+Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att användaren kan lägga till ett pussel med bred och höjd (och titel).
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida.
+
+**Steg:**
+
+1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
+2. Ange en titel med 1-50 tecken i fältet "Titel*"
+3. Ange ett tal mellan 1-100 000 i fältet "Bredd"
+4. Ange ett tal mellan 1-100 000 i fältet "Höjd"
+5. Klicka på knappen "Lägg till pussel"
+
+**Förväntade resultat:**
+
+- När användaren klickar på ikonen för att lägga till pussel omdirigeras användaren till sidan för att lägga till pussel.
+- När användaren klickar på knappen "Lägg till pussel" omdirigeras användaren tillbaka till sin profilsida.
+- På profilsidan visas pusslet som det senast tillagda pusslet längst ner i listan med pussel eller ensamt om det inte finns fler pussel. Eftersom ingen bild lades till när pusslet registrerades visas ersättningsbilden som består av vita pusselbitar. Under bilden på pusslet visas en rad med pusslets titel i blått, med tre blå prickar före titeln och tre blå prickar efter titeln. På raden under titeln visas ett grönt streck, en blå punkt och ett gult streck.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Testet genomfört med angiven titel: "Pussel 5"
+- Testet genomfört med angiven bredd: 40
+- Testet genomfört med angiven höjd: 50
+
+---
+&nbsp;  
+# TC4.13.0 Lägga till pussel med bredd (utan höjd) genererar felmeddelande
+
+Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att ett felmeddelande genereras om användaren endast anger bredd utan höjd.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida.
+
+**Steg:**
+
+1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
+2. Ange en titel med 1-50 tecken i fältet "Titel*"
+3. Ange ett tal mellan 1-100 000 i fältet "Bredd"
+4. Klicka på knappen "Lägg till pussel"
+
+**Förväntade resultat:**
+
+- När användaren klickar på ikonen för att lägga till pussel omdirigeras användaren till sidan för att lägga till pussel.
+- När användaren klickar på knappen "Lägg till pussel" visas felmeddelandet "Om bredd anges måste även höjd anges. Bredden får inte vara större än 100 000." ovanför knappen.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Testet genomfört med angiven titel: "Pussel 6"
+- Testet genomfört med angiven bredd: 40
+
+---
+&nbsp;  
+# TC4.14.0 Lägga till pussel med höjd (utan bredd) genererar felmeddelande
+
+Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att ett felmeddelande genereras om användaren endast anger höjd utan bredd.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida.
+
+**Steg:**
+
+1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
+2. Ange en titel med 1-50 tecken i fältet "Titel*"
+3. Ange ett tal mellan 1-100 000 i fältet "Höjd"
+4. Klicka på knappen "Lägg till pussel"
+
+**Förväntade resultat:**
+
+- När användaren klickar på ikonen för att lägga till pussel omdirigeras användaren till sidan för att lägga till pussel.
+- När användaren klickar på knappen "Lägg till pussel" visas felmeddelandet "Om höjd anges måste även bredd anges. Höjden får inte vara större än 100 000." ovanför knappen.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Testet genomfört med angiven titel: "Pussel 6"
+- Testet genomfört med angiven höjd: 50
+
+---
+&nbsp;  
+# TC4.15.0 Lägga till pussel med för stor bredd genererar felmeddelande
+
+Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att ett felmeddelande genereras om användaren endast anger en bredd som är större än 100 000.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida.
+
+**Steg:**
+
+1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
+2. Ange en titel med 1-50 tecken i fältet "Titel*"
+3. Ange talet "100001" i fältet "Bredd"
+4. Ange ett tal mellan 1-100 000 i fältet "Höjd"
+5. Klicka på knappen "Lägg till pussel"
+
+**Förväntade resultat:**
+
+- När användaren klickar på ikonen för att lägga till pussel omdirigeras användaren till sidan för att lägga till pussel.
+- När användaren klickar på knappen "Lägg till pussel" visas felmeddelandet "Om bredd anges måste även höjd anges. Bredden får inte vara större än 100 000." ovanför knappen.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Testet genomfört med angiven titel: "Pussel 6"
+- Testet genomfört med angiven höjd: 50
+
+---
+&nbsp;  
+# TC4.15.0 Lägga till pussel med för stor höjd genererar felmeddelande
+
+Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att ett felmeddelande genereras om användaren endast anger en höjd som är större än 100 000.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida.
+
+**Steg:**
+
+1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
+2. Ange en titel med 1-50 tecken i fältet "Titel*"
+3. Ange ett tal mellan 1-100 000 i fältet "Bredd"
+4. Ange talet "100001" i fältet "Höjd"
+5. Klicka på knappen "Lägg till pussel"
+
+**Förväntade resultat:**
+
+- När användaren klickar på ikonen för att lägga till pussel omdirigeras användaren till sidan för att lägga till pussel.
+- När användaren klickar på knappen "Lägg till pussel" visas felmeddelandet "Om höjd anges måste även bredd anges. Höjden får inte vara större än 100 000." ovanför knappen.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Testet genomfört med angiven titel: "Pussel 6"
+- Testet genomfört med angiven bredd: 40
