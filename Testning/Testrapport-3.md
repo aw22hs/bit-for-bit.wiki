@@ -565,7 +565,7 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anv�
 **Kommentarer:**
 
 - Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
-- Testet genomfört med angiven titel: "Pussel pussel pussel pussel pussel pussel pussel pussel"
+- Testet genomfört med angiven titel: "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
 
 ---
 &nbsp;  
@@ -850,7 +850,8 @@ Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna puss
 Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
-Detta testfall syftar till att verifiera att användaren kan lägga till ett pussel med bred och höjd (och titel).
+Detta testfall syftar till att verifiera att användaren kan lägga till ett pussel med bred och höjd (och titel) genom att utföra relevanta åtgärder i gränssnittet.
+
 
 **Förutsättningar:**
 
@@ -1082,7 +1083,7 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anv�
 
 1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
 2. Ange en titel med 1-50 tecken i fältet "Titel*"
-4. Ange ett tal mellan 1-100 000 i fältet "Bredd"
+3. Ange ett tal mellan 1-100 000 i fältet "Bredd"
 4. Ange "1a" i fältet "Höjd"
 5. Klicka på knappen "Lägg till pussel"
 
@@ -1100,3 +1101,193 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anv�
 - Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
 - Testet genomfört med angiven titel: "Pussel 6"
 - Testet genomfört med angiven bredd: 40
+
+---
+&nbsp;  
+# TC4.19.0 Lägga till pussel med tillverkare
+
+Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel
+Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att användaren kan lägga till ett pussel med tillverkare (och titel) genom att utföra relevanta åtgärder i gränssnittet.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida.
+
+**Steg:**
+
+1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
+2. Ange en titel med 1-50 tecken i fältet "Titel*"
+3. Ange en tillverkare med 1-50 tecken i fältet "Tillverkare"
+4. Klicka på knappen "Lägg till pussel"
+
+**Förväntade resultat:**
+
+- När användaren klickar på ikonen för att lägga till pussel omdirigeras användaren till sidan för att lägga till pussel.
+- När användaren klickar på knappen "Lägg till pussel" omdirigeras användaren till profilsidan.
+- På profilsidan visas pusslet som det senast tillagda pusslet längst ner i listan med pussel eller ensamt om det inte finns fler pussel. Eftersom ingen bild lades till när pusslet registrerades visas ersättningsbilden som består av vita pusselbitar. Under bilden visas en rad med pusslets titel i blått, med tre blå prickar före titeln och tre blå prickar efter titeln. På raden under titeln visas ett grönt streck, en blå punkt och namnet på tillverkaren i gult.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Testet genomfört med angiven titel: "Pussel 6"
+- Testet genomfört med angiven tillverkare: "Ravensburger"
+
+
+---
+&nbsp;  
+# TC4.20.0 Lägga till pussel med tillverkare med för långt namn genererar felmeddelande
+
+Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att ett felmeddelande genereras om användaren försöker lägga till en tillverkare med fler än 50 tecken.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida.
+
+**Steg:**
+
+1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
+2. Ange en titel med 1-50 tecken i fältet "Titel*"
+3. Ange en tillverkare med fler än 50 tecken i fältet "Tillverkare"
+4. Klicka på knappen "Lägg till pussel"
+
+**Förväntade resultat:**
+
+- När användaren klickar på ikonen för att lägga till pussel omdirigeras användaren till sidan för att lägga till pussel.
+- När användaren klickar på knappen "Lägg till pussel" visas felmeddelandet "Tillverkarens namn får inte innehålla fler än 50 tecken." ovanför knappen.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Testet genomfört med angiven titel: "Pussel 7"
+- Testet genomfört med angiven tillverkare: "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+
+---
+&nbsp;  
+# TC4.21.0 Lägga till pussel med "Senast lagt"-datum
+
+Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel
+Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+
+**Beskrivning:**
+Detta testfall syftar till att användaren kan lägga till ett pussel med "Senast lagt"-datum (och titel) genom att utföra relevanta åtgärder i gränssnittet.
+
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida.
+
+**Steg:**
+
+1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
+2. Ange en titel med 1-50 tecken i fältet "Titel*"
+3. Ange ett datum i formatet, antingen via kalendern eller genom att skriva i fältet
+4. Klicka på knappen "Lägg till pussel"
+
+**Förväntade resultat:**
+
+- När användaren klickar på ikonen för att lägga till pussel omdirigeras användaren till sidan för att lägga till pussel.
+- När användaren klickar på knappen "Lägg till pussel" omdirigeras användaren till profilsidan.
+- På profilsidan visas pusslet som det senast tillagda pusslet längst ner i listan med pussel eller ensamt om det inte finns fler pussel. Eftersom ingen bild lades till när pusslet registrerades visas ersättningsbilden som består av vita pusselbitar. Under bilden visas en rad med pusslets titel i blått, med tre blå prickar före titeln och tre blå prickar efter titeln. På raden under titeln visas ett grönt streck, en blå punkt och ett gult streck.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Testet genomfört med angiven titel: "Pussel 7"
+- Testet genomfört med angivet datum: 2024-05-01
+- Fältet korrigerar automatiskt till rätt datumformat, går ej att ange fel format via frontend
+
+---
+&nbsp;  
+# TC4.22.0 Lägga till pussel med förvaringsplats
+
+Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel
+Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att användaren kan lägga till ett pussel med angiven tillverkare (och titel) genom att utföra relevanta åtgärder i gränssnittet.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida.
+
+**Steg:**
+
+1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
+2. Ange en titel med 1-50 tecken i fältet "Titel*"
+3. Ange en förvaringsplats med 1-100 tecken i fältet "Förvaras i/på"
+4. Klicka på knappen "Lägg till pussel"
+
+**Förväntade resultat:**
+
+- När användaren klickar på ikonen för att lägga till pussel omdirigeras användaren till sidan för att lägga till pussel.
+- När användaren klickar på knappen "Lägg till pussel" omdirigeras användaren till profilsidan.
+- På profilsidan visas pusslet som det senast tillagda pusslet längst ner i listan med pussel eller ensamt om det inte finns fler pussel. Eftersom ingen bild lades till när pusslet registrerades visas ersättningsbilden som består av vita pusselbitar. Under bilden visas en rad med pusslets titel i blått, med tre blå prickar före titeln och tre blå prickar efter titeln. På raden under titeln visas ett grönt streck, en blå punkt och namnet på tillverkaren i gult.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Testet genomfört med angiven titel: "Pussel 8"
+- Testet genomfört med angiven förvaringsplats: "Kontoret"
+
+
+---
+&nbsp;  
+# TC4.23.0 Lägga till pussel med förvaringsplats med för många tecken genererar felmeddelande
+
+Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att ett felmeddelande genereras om användaren försöker lägga till en förvaringsplats med fler än 100 tecken.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida.
+
+**Steg:**
+
+1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
+2. Ange en titel med 1-50 tecken i fältet "Titel*"
+3. Ange en tillverkare med fler än 100 tecken i fältet "Förvaras i/på"
+4. Klicka på knappen "Lägg till pussel"
+
+**Förväntade resultat:**
+
+- När användaren klickar på ikonen för att lägga till pussel omdirigeras användaren till sidan för att lägga till pussel.
+- När användaren klickar på knappen "Lägg till pussel" visas felmeddelandet "Namnet på platsen där pusslet förvaras får inte innehålla fler än 100 tecken." ovanför knappen.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Testet genomfört med angiven titel: "Pussel 9"
+- Testet genomfört med angiven tillverkare: "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
