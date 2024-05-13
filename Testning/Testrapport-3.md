@@ -1290,4 +1290,153 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anv�
 
 - Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
 - Testet genomfört med angiven titel: "Pussel 9"
-- Testet genomfört med angiven tillverkare: "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+- Testet genomfört med angiven förvaringsplats: "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+
+---
+&nbsp;  
+# TC4.24.0 Lägga till pussel med privat anteckning
+
+Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel
+Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att användaren kan lägga till ett pussel med en privat anteckning (och titel) genom att utföra relevanta åtgärder i gränssnittet.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida.
+
+**Steg:**
+
+1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
+2. Ange en titel med 1-50 tecken i fältet "Titel*"
+3. Ange en privat anteckning med 1-1 000 tecken i fältet "Privat anteckning"
+4. Klicka på knappen "Lägg till pussel"
+
+**Förväntade resultat:**
+
+- När användaren klickar på ikonen för att lägga till pussel omdirigeras användaren till sidan för att lägga till pussel.
+- När användaren klickar på knappen "Lägg till pussel" omdirigeras användaren till profilsidan.
+- På profilsidan visas pusslet som det senast tillagda pusslet längst ner i listan med pussel eller ensamt om det inte finns fler pussel. Eftersom ingen bild lades till när pusslet registrerades visas ersättningsbilden som består av vita pusselbitar. Under bilden visas en rad med pusslets titel i blått, med tre blå prickar före titeln och tre blå prickar efter titeln. På raden under titeln visas ett grönt streck, en blå punkt och namnet på tillverkaren i gult.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Testet genomfört med angiven titel: "Pussel 9"
+- Testet genomfört med angiven privat anteckning: "Min privata anteckning"
+
+---
+&nbsp;  
+# TC4.25.0 Lägga till pussel med för lång privat anteckning genererar felmeddelande
+
+Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att ett felmeddelande genereras om användaren försöker lägga till en privat anteckning med fler än 1 000 tecken.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida.
+
+**Steg:**
+
+1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
+2. Ange en titel med 1-50 tecken i fältet "Titel*"
+3. Ange en privat anteckning med fler än 1 000 tecken i fältet "Privat anteckning"
+4. Klicka på knappen "Lägg till pussel"
+
+**Förväntade resultat:**
+
+- När användaren klickar på ikonen för att lägga till pussel omdirigeras användaren till sidan för att lägga till pussel.
+- När användaren klickar på knappen "Lägg till pussel" visas felmeddelandet "Den privata anteckningen får inte innehålla fler än 1 000 tecken." ovanför knappen.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Testet genomfört med angiven titel: "Pussel 10"
+- Testet genomfört med angiven privat anteckning: "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+
+---
+&nbsp;  
+# TC4.26.0 Lägga till pussel med delad anteckning
+
+Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel
+Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att användaren kan lägga till ett pussel med en delad anteckning (och titel) genom att utföra relevanta åtgärder i gränssnittet.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida.
+
+**Steg:**
+
+1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
+2. Ange en titel med 1-50 tecken i fältet "Titel*"
+3. Ange en delad anteckning med 1-1 000 tecken i fältet "Delad anteckning"
+4. Klicka på knappen "Lägg till pussel"
+
+**Förväntade resultat:**
+
+- När användaren klickar på ikonen för att lägga till pussel omdirigeras användaren till sidan för att lägga till pussel.
+- När användaren klickar på knappen "Lägg till pussel" omdirigeras användaren till profilsidan.
+- På profilsidan visas pusslet som det senast tillagda pusslet längst ner i listan med pussel eller ensamt om det inte finns fler pussel. Eftersom ingen bild lades till när pusslet registrerades visas ersättningsbilden som består av vita pusselbitar. Under bilden visas en rad med pusslets titel i blått, med tre blå prickar före titeln och tre blå prickar efter titeln. På raden under titeln visas ett grönt streck, en blå punkt och namnet på tillverkaren i gult.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Testet genomfört med angiven titel: "Pussel 10"
+- Testet genomfört med angiven delad anteckning: "Min delade anteckning"
+
+---
+&nbsp;  
+# TC4.25.0 Lägga till pussel med för lång delad anteckning genererar felmeddelande
+
+Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att ett felmeddelande genereras om användaren försöker lägga till en delad anteckning med fler än 1 000 tecken.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida.
+
+**Steg:**
+
+1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
+2. Ange en titel med 1-50 tecken i fältet "Titel*"
+3. Ange en delad anteckning med fler än 1 000 tecken i fältet "Delad anteckning"
+4. Klicka på knappen "Lägg till pussel"
+
+**Förväntade resultat:**
+
+- När användaren klickar på ikonen för att lägga till pussel omdirigeras användaren till sidan för att lägga till pussel.
+- När användaren klickar på knappen "Lägg till pussel" visas felmeddelandet "Den delade anteckningen får inte innehålla fler än 1 000 tecken." ovanför knappen.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Testet genomfört med angiven titel: "Pussel 11"
+- Testet genomfört med angiven tillverkare: "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+
