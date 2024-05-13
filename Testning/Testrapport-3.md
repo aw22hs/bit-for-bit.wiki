@@ -2,7 +2,8 @@
 
 ## **Tester i Postman**
 Då applikationens backend har utvecklats i takt med att frontenden har utvecklats har det skett en del ändringar i Postman-testerna. Vissa tester har tillkommit och andra har fallit bort. Även vissa av de befintliga testerna har uppdaterats, t ex i form av nya förväntade svarsmeddelanden.  
-En ny fil med Postman-tester finns tillgänglig [här](https://github.com/aw22hs/bit-for-bit-backend/blob/main/tests/iteration-7.postman_collection.json). Dessa testsviter finns dokumenterade i Postman (antal tester per testsvit anges inom parantes):  
+En ny fil med Postman-tester finns tillgänglig [här](https://github.com/aw22hs/bit-for-bit-backend/blob/main/tests/iteration-7.postman_collection.json).  
+Dessa testsviter finns dokumenterade i Postman (antal tester per testsvit anges inom parantes):  
 - Create user (2)
 - Create user with existing username (2)
 - Create user without username (2)
@@ -50,7 +51,7 @@ En ny fil med Postman-tester finns tillgänglig [här](https://github.com/aw22hs
 **Testmiljö:** macOS Ventura 13.6.6, Safari v17.4.1, Firefox v125.0.3, Chrome v121.0.6167.160, Node.js v20.9.0, React v18.2.0
 
 | Test     | I2   | I3   | I5   | I6   | I8   | I9   | I15  | I16  | I22  | I24  |
-|----------|------|------|------|------|------|------|------|------|------|------|
+|----------|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
 | TC1.1.0  | 1/OK | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    |
 | TC1.2.0  | 1/OK | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    |
 | TC1.3.0  | 1/OK | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    |
@@ -94,8 +95,13 @@ En ny fil med Postman-tester finns tillgänglig [här](https://github.com/aw22hs
 | TC4.29.0 | 0    | 1/OK | 0    | 0    | 0    | 0    | 0    | 0    | 1/OK | 0    |
 | TC4.30.0 | 0    | 1/OK | 0    | 0    | 0    | 0    | 0    | 0    | 1/OK | 0    |
 | TC5.1.0  | 0    | 0    | 0    | 0    | 0    | 0    | 1/OK | 0    | 0    | 0    |
-| TC6.1.0  | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 1/OK | 0    | 0    |
-
+| TC6.1.0  | 0    | 0    | 1/OK | 1/OK | 0    | 0    | 0    | 1/OK | 0    | 0    |
+| TC7.1.0  | 0    | 0    | 0    | 0    | 1/OK | 0    | 0    | 0    | 0    | 0    |
+| TC7.2.0  | 0    | 0    | 0    | 0    | 1/OK | 0    | 0    | 0    | 0    | 0    |
+| TC7.3.0  | 0    | 0    | 0    | 0    | 1/OK | 0    | 0    | 0    | 0    | 0    |
+| TC7.4.0  | 0    | 0    | 0    | 0    | 1/OK | 0    | 0    | 0    | 0    | 0    |
+| TC7.5.0  | 0    | 0    | 0    | 0    | 1/OK | 0    | 0    | 0    | 0    | 0    |
+| COVERAGE & SUCCESS | 11/OK | 30/OK | 2/OK | 2/OK | 4/OK | 12/OK | 1/OK | 1/OK | 30/OK | 1/OK |
 
 # TC1.1.0 Skapa ett nytt användarkonto  
 Issue #2 - Användaren ska kunna skapa ett användarkonto och logga in
@@ -1138,7 +1144,7 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anv�
 # TC4.19.0 Lägga till pussel med tillverkare
 
 Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel
+Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
 Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
@@ -1213,7 +1219,7 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anv�
 # TC4.21.0 Lägga till pussel med "Senast lagt"-datum
 
 Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel
+Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
 Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
@@ -1253,7 +1259,7 @@ Detta testfall syftar till att användaren kan lägga till ett pussel med "Senas
 # TC4.22.0 Lägga till pussel med förvaringsplats
 
 Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel
+Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
 Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
@@ -1328,7 +1334,7 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anv�
 # TC4.24.0 Lägga till pussel med privat anteckning
 
 Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel
+Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
 Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
@@ -1402,7 +1408,7 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anv�
 # TC4.26.0 Lägga till pussel med delad anteckning
 
 Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel
+Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
 Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
@@ -1476,8 +1482,8 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anv�
 # TC4.28.0 Lägga till pussel som är utlånat
 
 Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #6 - Användaren ska kunna ange att ett pussel är utlånat
-Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel
+Issue #6 - Användaren ska kunna ange att ett pussel är utlånat  
+Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
 Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
@@ -1499,7 +1505,7 @@ Detta testfall syftar till att verifiera att användaren kan lägga till ett pus
 
 - När användaren klickar på ikonen för att lägga till pussel omdirigeras användaren till sidan för att lägga till pussel.
 - När användaren klickar på knappen "Lägg till pussel" omdirigeras användaren till profilsidan.
-- På profilsidan visas pusslet som det senast tillagda pusslet längst ner i listan med pussel eller ensamt om det inte finns fler pussel. Eftersom ingen bild lades till när pusslet registrerades visas ersättningsbilden som består av vita pusselbitar. Under bilden visas en rad med pusslets titel i blått, med tre blå prickar före titeln och tre blå prickar efter titeln. På raden under titeln visas ett grönt streck, en blå punkt och namnet på tillverkaren i gult.
+- På profilsidan visas pusslet som det senast tillagda pusslet längst ner i listan med pussel eller ensamt om det inte finns fler pussel. Eftersom ingen bild lades till när pusslet registrerades visas ersättningsbilden som består av vita pusselbitar. Under bilden visas en rad med pusslets titel i blått, med tre blå prickar före titeln och tre blå prickar efter titeln. På raden under titeln visas ett grönt streck, en blå punkt och namnet på tillverkaren i gult. Att pusslet är utlånat syns genom att bilden har ett transparent vitt lager över sig.
 
 **Testresultat:**
 
@@ -1620,6 +1626,8 @@ Detta testfall syftar till att verifiera att användaren kan ta bort ett registr
 &nbsp;  
 # TC6.1.0 Ändra information om pussel
 
+Issue #5 - Användaren ska kunna lägga upp egna bilder på pusslet  
+Issue #6 - Användaren ska kunna ange att ett pussel är utlånat  
 Issue #16 - Användare ska kunna ändra information om pusslet efter att det har sparats på användarens profil  
 
 **Beskrivning:**
@@ -1663,3 +1671,204 @@ Detta testfall syftar till att verifiera att användaren kan uppdatera informati
   - Privat anteckning: Lite dålig kvalitet på bitarna.
   - Delad anteckning: Jättefint motiv!
   - Utlånat till: Ellen
+
+---
+&nbsp;  
+# TC7.1.0 Filtrera fram utlånade pussel
+
+Issue #8 - Användaren ska kunna sortera och filtrera sina pussel enligt olika egenskaper  
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att användaren kan filtrera fram endast de pussel som är utlånade.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida. Användaren har registrerat ett eller flera pussel som syns i listan med pussel.
+
+**Steg:**
+
+1. Klicka på filterikonen, den vänstra av de två ikonerna under headern.
+2. Inuti den rödprickiga ramen, klicka på alternativet "Utlånade".
+3. Klicka på filterikonen
+4. Klicka på filterikonen igen
+5. Inuti den rödprickiga ramen, klicka på alternativet "Alla".
+
+**Förväntade resultat:**
+
+- När användaren klickar på filterikonen ska filterfältet visas i form av två filtertyper. Det ena filtret har en rödprickig ram och har tre alternativ; "Alla", "Utlånade" och "Inte utlånade". Det andra filtret har en grönprickig ram med alternativ baserat på de olika antal pusselbitar som sparats i respektive pussel.
+- När användaren klickar på "Utlånade" visas endast de utlånade pusslen i listan.
+- När användaren klickar på filterikonen försvinner filterfältet, men filtreringen finns kvar.
+- När användaren klickar på filterikonen igen visas filterfältet igen.
+- När användaren klickar på "Alla" visas alla pussel i listan.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Titel på utlånade pussel: "Skidåkning" och "Pussel 11"
+
+---
+&nbsp;  
+# TC7.2.0 Filtrera fram icke-utlånade pussel
+
+Issue #8 - Användaren ska kunna sortera och filtrera sina pussel enligt olika egenskaper  
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att användaren kan filtrera fram endast de pussel som inte är utlånade.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida. Användaren har registrerat ett eller flera pussel som syns i listan med pussel.
+
+**Steg:**
+
+1. Klicka på filterikonen, den vänstra av de två ikonerna under headern.
+2. Inuti den rödprickiga ramen, klicka på alternativet "Inte utlånade".
+3. Klicka på filterikonen
+4. Klicka på filterikonen igen
+5. Inuti den rödprickiga ramen, klicka på alternativet "Alla".
+
+**Förväntade resultat:**
+
+- När användaren klickar på filterikonen ska filterfältet visas i form av två filtertyper. Det ena filtret har en rödprickig ram och har tre alternativ; "Alla", "Utlånade" och "Inte utlånade". Det andra filtret har en grönprickig ram med alternativ baserat på de olika antal pusselbitar som sparats i respektive pussel.
+- När användaren klickar på "Inte utlånade" visas endast de pussel som inte är utlånade i listan.
+- När användaren klickar på filterikonen försvinner filterfältet, men filtreringen finns kvar.
+- När användaren klickar på filterikonen igen visas filterfältet igen.
+- När användaren klickar på "Alla" visas alla pussel i listan.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Titel på icke-utlånade pussel:
+  - Pussel 1
+  - Pussel 2
+  - Pussel 3
+  - Pussel 4
+  - Pussel 6
+  - Pussel 8
+  - Pussel 9
+  - Pussel 10
+
+---
+&nbsp;  
+# TC7.3.0 Filtrera fram pussel på antal bitar
+
+Issue #8 - Användaren ska kunna sortera och filtrera sina pussel enligt olika egenskaper  
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att användaren kan filtrera fram endast de pussel som har ett visst antal bitar.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida. Användaren har registrerat ett eller flera pussel med angivet antal bitar som syns i listan med pussel.
+
+**Steg:**
+
+1. Klicka på filterikonen, den vänstra av de två ikonerna under headern.
+2. Inuti den grönprickiga ramen, bocka i ett av de alternativ som visas.
+3. Klicka på filterikonen
+4. Klicka på filterikonen igen
+5. Inuti den grönprickiga ramen, bocka ur det valda alternativet.
+
+**Förväntade resultat:**
+
+- När användaren klickar på filterikonen ska filterfältet visas i form av två filtertyper. Det ena filtret har en rödprickig ram och har tre alternativ; "Alla", "Utlånade" och "Inte utlånade". Det andra filtret har en grönprickig ram med alternativ baserat på de olika antal pusselbitar som sparats i respektive pussel.
+- När användaren bockar i ett av alternativen med antal pusselbitar visas endast de pussel som har det antalet pusselbitar registrerat.
+- När användaren klickar på filterikonen försvinner filterfältet, men filtreringen finns kvar.
+- När användaren klickar på filterikonen igen visas filterfältet igen.
+- När användaren bockar ur alternativet visas alla pussel i listan.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Titel på pussel med 1 000 bitar (förbockat alternativ): "Pussel 3" och "Pussel 4"
+
+---
+&nbsp;  
+# TC7.4.0 Filtrera fram pussel på antal bitar med flera alternativ
+
+Issue #8 - Användaren ska kunna sortera och filtrera sina pussel enligt olika egenskaper  
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att användaren kan filtrera fram endast de pussel som har ett visst antal bitar och ange flera alternativ.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida. Användaren har registrerat ett eller flera pussel med angivet antal bitar som syns i listan med pussel. Det måste vara minst två olika antal bitar registrerade hos pusslen som finns i listan.
+
+**Steg:**
+
+1. Klicka på filterikonen, den vänstra av de två ikonerna under headern.
+2. Inuti den grönprickiga ramen, bocka i flera av de alternativ som visas.
+3. Klicka på filterikonen
+4. Klicka på filterikonen igen
+5. Inuti den grönprickiga ramen, bocka ur de valda alternativen.
+
+**Förväntade resultat:**
+
+- När användaren klickar på filterikonen ska filterfältet visas i form av två filtertyper. Det ena filtret har en rödprickig ram och har tre alternativ; "Alla", "Utlånade" och "Inte utlånade". Det andra filtret har en grönprickig ram med alternativ baserat på de olika antal pusselbitar som sparats i respektive pussel.
+- När användaren bockar i ett av alternativen med antal pusselbitar visas endast de pussel som har det antalet pusselbitar registrerat. När användaren bockar i ytterligare ett alternativ visas även de pussel som har det andra alternativet av antalet pusselbitar registrerat i listan.
+- När användaren klickar på filterikonen försvinner filterfältet, men filtreringen finns kvar.
+- När användaren klickar på filterikonen igen visas filterfältet igen.
+- När användaren bockar ur alternativen visas alla pussel i listan.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Titel på pussel med 500 och 1 000 bitar (förbockade alternativ): "Pussel 3", "Pussel 4" och "Skidåkning"
+
+---
+&nbsp;  
+# TC7.5.0 Filtrera fram utlånade pussel på antal bitar med flera alternativ
+
+Issue #8 - Användaren ska kunna sortera och filtrera sina pussel enligt olika egenskaper  
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att användaren kan filtrera fram endast de pussel som har ett visst antal bitar och ange flera alternativ samt filtrera fram vilka av dessa som är utlånade samtidigt.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida. Användaren har registrerat ett eller flera pussel med angivet antal bitar som syns i listan med pussel. Det måste vara minst två olika antal bitar registrerade hos pusslen som finns i listan samt minst ett av dessa vara utlånat.
+
+**Steg:**
+
+1. Klicka på filterikonen, den vänstra av de två ikonerna under headern.
+2. Inuti den grönprickiga ramen, bocka i flera av de alternativ som visas.
+3. Inuti den rödprickiga ramen, klicka på alternativet "Utlånade".
+4. Klicka på filterikonen
+5. Klicka på filterikonen igen
+6. Inuti den grönprickiga ramen, bocka ur de valda alternativen.
+7. Inuti den rödprickiga ramen, klicka på alternativet "Alla".
+
+**Förväntade resultat:**
+
+- När användaren klickar på filterikonen ska filterfältet visas i form av två filtertyper. Det ena filtret har en rödprickig ram och har tre alternativ; "Alla", "Utlånade" och "Inte utlånade". Det andra filtret har en grönprickig ram med alternativ baserat på de olika antal pusselbitar som sparats i respektive pussel.
+- När användaren bockar i ett av alternativen med antal pusselbitar visas endast de pussel som har det antalet pusselbitar registrerat. När användaren bockar i ytterligare ett alternativ visas även de pussel som har det andra alternativet av antalet pusselbitar registrerat i listan.
+- När användaren klickar på "Utlånade" visas endast de pussel som är utlånade med det antal pusselbitar som har valts i steget innan.
+- När användaren klickar på filterikonen försvinner filterfältet, men filtreringen finns kvar.
+- När användaren klickar på filterikonen igen visas filterfältet igen.
+- När användaren bockar ur alternativen och klickar på "Alla" visas alla pussel i listan.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Titel på pussel med 500 och 1 000 bitar (förbockade alternativ) som är utlånade: "Skidåkning"
