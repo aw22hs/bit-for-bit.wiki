@@ -63,6 +63,9 @@ En ny fil med Postman-tester finns tillgänglig [här](https://github.com/aw22hs
 | TC2.2.0 | 1/OK | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    |
 | TC2.3.0 | 1/OK | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    |
 | TC3.1.0 | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 1/OK |
+| TC4.1.0 | 0    | 1/OK | 0    | 0    | 0    | 1/OK | 0    | 0    | 1/OK | 0    |
+| TC4.2.0 | 0    | 1/OK | 0    | 0    | 0    | 1/OK | 0    | 0    | 1/OK | 0    |
+| TC4.3.0 | 0    | 1/OK | 0    | 0    | 0    | 0    | 0    | 0    | 1/OK | 0    |
 
 # TC1.1.0 Skapa ett nytt användarkonto  
 Issue #2 - Användaren ska kunna skapa ett användarkonto och logga in
@@ -88,7 +91,7 @@ Detta testfall syftar till att verifiera att användaren kan skapa ett nytt kont
   - id: MongoDBs ID för dokumentet
   - username: Användarens användarnamn  
   - password: Användarens krypterade och hashade lösenord
-  - firends: En tom array där den vän/de vänner som användaren lägger till kommer att adderas
+  - friends: En tom array där den vän/de vänner som användaren lägger till kommer att adderas
 
 **Testresultat:**
 
@@ -306,7 +309,7 @@ Detta testfall syftar till att verifiera att användaren inte kan skapa ett nytt
 &nbsp;  
 # TC2.1.0 Logga in på konto
 
-Issue #2 - Användaren ska kunna skapa ett användarkonto och logga in
+Issue #2 - Användaren ska kunna skapa ett användarkonto och logga in  
 Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel
 
 **Beskrivning:**
@@ -318,7 +321,7 @@ Detta testfall syftar till att verifiera att användaren framgångsrikt kan logg
 
 **Steg:**
 
-1. Ange användarnamn "a" och lösenord "losenord10".
+1. Ange användarnamn och lösenord.
 2. Klicka på "Login"-knappen.
 
 **Förväntade resultat:**
@@ -327,7 +330,7 @@ Detta testfall syftar till att verifiera att användaren framgångsrikt kan logg
 - En header med titlen "Bit För Bit" visas längst upp i applikationen tillsammans med en ikon för att logga ut.
 - Under headern visas två knappar; en för att lägga till ett nytt pussel och en för att visa filter.
 - Om användaren inte har lagt upp några pussel tidigare visas texten "Inga pussel att visa" under headern.
-- Om användaren har lagt upp pussel tidigare visas detta/dessa i en rullista.
+- Om användaren har lagt upp pussel tidigare visas detta/dessa i en lista.
 
 **Testresultat:**
 
@@ -335,6 +338,7 @@ Detta testfall syftar till att verifiera att användaren framgångsrikt kan logg
 
 **Kommentarer:**
 
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".  
 - Ibland behöver sidan laddas om för att användaren ska dirigeras till sidan för att välja grupp efter att användaren har klickat på "Logga in" trots att loggen visar att användaren är inloggad. Ibland måste användare manuellt lägga till "/my-puzzles" i URL-adressen då token finns sparad i webbläsaren, men användaren inte omdirigeras. Detta behöver undersökas mer.
 
 ---
@@ -352,7 +356,7 @@ Detta testfall syftar till att verifiera att användaren inte loggas in om fel a
 
 **Steg:**
 
-1. Ange användarnamn "aa" och lösenord "losenord10".
+1. Ange ett felaktigt användarnamn och lösenord.
 2. Klicka på "Logga in"-knappen.
 
 **Förväntade resultat:**
@@ -362,6 +366,10 @@ Detta testfall syftar till att verifiera att användaren inte loggas in om fel a
 **Testresultat:**
 
 - ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "aa" och angivet lösenord "losenord10".  
 
 ---
 &nbsp;  
@@ -378,7 +386,7 @@ Detta testfall syftar till att verifiera att användaren inte loggas in om fel l
 
 **Steg:**
 
-1. Ange användarnamn "admin" och lösenord "losenord1".
+1. Ange användarnamn och felaktigt lösenord.
 2. Klicka på "Logga in"-knappen.
 
 **Förväntade resultat:**
@@ -388,6 +396,10 @@ Detta testfall syftar till att verifiera att användaren inte loggas in om fel l
 **Testresultat:**
 
 - ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord1".  
 
 ---
 &nbsp;  
@@ -414,3 +426,342 @@ Detta testfall syftar till att verifiera att användaren framgångsrikt kan logg
 
 - ✅ Test lyckat.
 
+---
+&nbsp;  
+# TC4.1.0 Lägga till pussel med endast titel
+
+Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
+Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att användaren framgångsrikt kan lägga till ett pussel genom att utföra relevanta åtgärder i gränssnittet.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida.
+
+**Steg:**
+
+1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
+2. Ange en titel med 1-50 tecken i fältet "Titel*"
+3. Klicka på knappen "Lägg till pussel"
+
+**Förväntade resultat:**
+
+- När användaren klickar på ikonen för att lägga till pussel omdirigeras användaren till sidan för att lägga till pussel.
+- När användaren klickar på knappen "Lägg till pussel" omdirigeras användaren tillbaka till sin profilsida.
+- På profilsidan visas pusslet som det senast tillagda pusslet längst ner i listan med pussel eller ensamt om det inte finns fler pussel. Eftersom ingen bild lades till när pusslet registrerades visas ersättningsbilden som består av vita pusselbitar. Under bilden visas en rad med pusslets titel i blått, med tre blå prickar före titeln och tre blå prickar efter titeln. På raden under titeln visas ett grönt streck, en blå punkt och ett gult streck.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Testet genomfört med angiven titel: "Pussel 1"
+
+---
+&nbsp;  
+# TC4.2.0 Lägga till pussel med bild
+
+Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
+Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att användaren framgångsrikt kan lägga till ett pussel med bild (och titel) genom att utföra relevanta åtgärder i gränssnittet.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida.
+
+**Steg:**
+
+1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
+2. Klicka på knappen "Välj fil" (Safari)/ "Bläddra..." (Firefox)/ "Choose file" (Chrome) och välj en bild att lägga till alternativt ta en ny bild med kameran i telefonen
+3. Ange en titel med 1-50 tecken i fältet "Titel*"
+4. Klicka på knappen "Lägg till pussel"
+
+**Förväntade resultat:**
+
+- När användaren klickar på ikonen för att lägga till pussel omdirigeras användaren till sidan för att lägga till pussel.
+- När användaren klickar på knappen "Lägg till pussel" omdirigeras användaren tillbaka till sin profilsida.
+- På profilsidan visas pusslet som det senast tillagda pusslet längst ner i listan med pussel eller ensamt om det inte finns fler pussel. Bilden som lades till visas i listan. Under bilden på pusslet visas en rad med pusslets titel i blått, med tre blå prickar före titeln och tre blå prickar efter titeln. På raden under titeln visas ett grönt streck, en blå punkt och ett gult streck.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Testet genomfört med angiven titel: "Pussel 2"
+
+---
+&nbsp;  
+# TC4.3.0 Lägga till pussel utan titel genererar felmeddelande
+
+Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att ett felmeddelande genereras om användaren försöker lägga till ett pussel utan titel.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida.
+
+**Steg:**
+
+1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
+2. Klicka på knappen "Välj fil" (Safari)/ "Bläddra..." (Firefox)/ "Choose file" (Chrome) och välj en bild att lägga till alternativt ta en ny bild med kameran i telefonen
+3. Klicka på knappen "Lägg till pussel"
+
+**Förväntade resultat:**
+
+- När användaren klickar på ikonen för att lägga till pussel omdirigeras användaren till sidan för att lägga till pussel.
+- När användaren klickar på knappen "Lägg till pussel" visas felmeddelandet "Pusslets titel måste anges." ovanför knappen.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+
+---
+&nbsp;  
+# TC4.4.0 Lägga till pussel med för lång titel genererar felmeddelande
+
+Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att ett felmeddelande genereras om användaren försöker lägga till ett pussel med en titel längre än 50 tecken.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida.
+
+**Steg:**
+
+1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
+2. Klicka på knappen "Välj fil" (Safari)/ "Bläddra..." (Firefox)/ "Choose file" (Chrome) och välj en bild att lägga till alternativt ta en ny bild med kameran i telefonen
+4. Ange en titel längre än 50 tecken i fältet "Titel*"
+3. Klicka på knappen "Lägg till pussel"
+
+**Förväntade resultat:**
+
+- När användaren klickar på ikonen för att lägga till pussel omdirigeras användaren till sidan för att lägga till pussel.
+- När användaren klickar på knappen "Lägg till pussel" visas felmeddelandet "Pusslets titel måste anges." ovanför knappen.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Testet genomfört med angiven titel: "Pussel pussel pussel pussel pussel pussel pussel pussel"
+
+---
+&nbsp;  
+# TC4.5.0 Lägga till pussel med antal bitar
+
+Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
+Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att användaren framgångsrikt kan lägga till ett pussel med antal bitar angivna (och titel) genom att utföra relevanta åtgärder i gränssnittet.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida.
+
+**Steg:**
+
+1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
+2. Ange en titel med 1-50 tecken i fältet "Titel*"
+3. Ange ett antal mellan 2-20 000 i fältet "Antal bitar"
+4. Klicka på knappen "Lägg till pussel"
+
+**Förväntade resultat:**
+
+- När användaren klickar på ikonen för att lägga till pussel omdirigeras användaren till sidan för att lägga till pussel.
+- När användaren fyller i fältet "Antal bitar" visas "Komplett" med tillhörande checkbox
+- När användaren klickar på knappen "Lägg till pussel" omdirigeras användaren tillbaka till sin profilsida.
+- På profilsidan visas pusslet som det senast tillagda pusslet längst ner i listan med pussel eller ensamt om det inte finns fler pussel. Eftersom ingen bild lades till när pusslet registrerades visas ersättningsbilden som består av vita pusselbitar. Under bilden på pusslet visas en rad med pusslets titel i blått, med tre blå prickar före titeln och tre blå prickar efter titeln. På raden under titeln visas "1000" i grönt, en blå punkt och ett gult streck.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Testet genomfört med angiven titel: "Pussel 3"
+- Testet genomfört med angivet antal bitar: 1000
+
+---
+&nbsp;  
+# TC4.6.0 Lägga till pussel med saknade bitar
+
+Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
+Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att användaren framgångsrikt kan lägga till ett pussel med antal bitar angivna samt antal saknade bitar (och titel) genom att utföra relevanta åtgärder i gränssnittet.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida.
+
+**Steg:**
+
+1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
+2. Ange en titel med 1-50 tecken i fältet "Titel*"
+3. Ange ett antal mellan 2-20 000 i fältet "Antal bitar"
+4. Bocka ur checkboxen "Komplett"
+5. Ange ett antal som är mindre än antal bitar i fältet "Antal saknade bitar"
+4. Klicka på knappen "Lägg till pussel"
+
+**Förväntade resultat:**
+
+- När användaren klickar på ikonen för att lägga till pussel omdirigeras användaren till sidan för att lägga till pussel.
+- När användaren fyller i fältet "Antal bitar" visas "Komplett" med tillhörande checkbox
+- När användaren bockar ut checkboxen "Komplett" visas fältet "Antal saknade bitar"
+- När användaren klickar på knappen "Lägg till pussel" omdirigeras användaren tillbaka till sin profilsida.
+- På profilsidan visas pusslet som det senast tillagda pusslet längst ner i listan med pussel eller ensamt om det inte finns fler pussel. Eftersom ingen bild lades till när pusslet registrerades visas ersättningsbilden som består av vita pusselbitar. Under bilden på pusslet visas en rad med pusslets titel i blått, med tre blå prickar före titeln och tre blå prickar efter titeln. På raden under titeln visas antalet bitar i grönt, en blå punkt och ett gult streck.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Testet genomfört med angiven titel: "Pussel 4"
+- Testet genomfört med angivet antal bitar: 1000
+- Testet genomfört med angivet antal saknade bitar: 1
+
+---
+&nbsp;  
+# TC4.7.0 Lägga till pussel med fler antal saknade bitar än antal bitar i pusslet genererar felmeddelande
+
+Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att ett felmeddelande genereras om antal bitar som saknas är fler än antal bitar i pusslet.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida.
+
+**Steg:**
+
+1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
+2. Ange en titel med 1-50 tecken i fältet "Titel*"
+3. Ange ett antal mellan 2-20 000 i fältet "Antal bitar"
+4. Bocka ur checkboxen "Komplett"
+5. Ange ett antal som är större än antalet angivna bitar (punkt 3) i fältet "Antal saknade bitar"
+6. Klicka på knappen "Lägg till pussel"
+
+**Förväntade resultat:**
+
+- När användaren klickar på ikonen för att lägga till pussel omdirigeras användaren till sidan för att lägga till pussel.
+- När användaren fyller i fältet "Antal bitar" visas "Komplett" med tillhörande checkbox
+- När användaren bockar ut checkboxen "Komplett" visas fältet "Antal saknade bitar"
+- När användaren klickar på knappen "Lägg till pussel" visas felmeddelandet "Antal saknade bitar kan inte vara fler än antalet bitar." ovanför knappen.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Testet genomfört med angiven titel: "Pussel 5"
+- Testet genomfört med angivet antal bitar: 2
+- Testet genomfört med angivet antal saknade bitar: 3
+
+---
+&nbsp;  
+# TC4.8.0 Lägga till pussel med en pusselbit genererar felmeddelande
+
+Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att ett felmeddelande genereras om antal bitar i pusslet är 1.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida.
+
+**Steg:**
+
+1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
+2. Ange en titel med 1-50 tecken i fältet "Titel*"
+3. Ange "1" i fältet "Antal bitar"
+4. Klicka på knappen "Lägg till pussel"
+
+**Förväntade resultat:**
+
+- När användaren klickar på ikonen för att lägga till pussel omdirigeras användaren till sidan för att lägga till pussel.
+- När användaren fyller i fältet "Antal bitar" visas "Komplett" med tillhörande checkbox
+- När användaren klickar på knappen "Lägg till pussel" visas felmeddelandet "Antal bitar måste vara ett heltal mellan 2 och 20 000." ovanför knappen.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Testet genomfört med angiven titel: "Pussel 5"
+- Testet genomfört med angivet antal bitar: 1
+
+---
+&nbsp;  
+# TC4.9.0 Lägga till pussel markerat som inkomplett utan saknade bitar genererar felmeddelande
+
+Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att ett felmeddelande genereras om antal bitar i pusslet är 1.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida.
+
+**Steg:**
+
+1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
+2. Ange en titel med 1-50 tecken i fältet "Titel*"
+3. Ange ett antal mellan 2-20 000 i fältet "Antal bitar"
+4. Bocka ur checkboxen "Komplett"
+5. Klicka på knappen "Lägg till pussel"
+
+**Förväntade resultat:**
+
+- När användaren klickar på ikonen för att lägga till pussel omdirigeras användaren till sidan för att lägga till pussel.
+- När användaren fyller i fältet "Antal bitar" visas "Komplett" med tillhörande checkbox
+- När användaren klickar på knappen "Lägg till pussel" visas felmeddelandet "Om pusslet inte är komplett måste antalet saknad bitar anges." ovanför knappen.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Testet genomfört med angiven titel: "Pussel 5"
+- Testet genomfört med angivet antal bitar: 1000
