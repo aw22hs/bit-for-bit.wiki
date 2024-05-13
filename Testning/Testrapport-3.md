@@ -961,7 +961,7 @@ Issue #3 - I applikationen ska användare kunna spara information om sina pussel
 Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
-Detta testfall syftar till att verifiera att ett felmeddelande genereras om användaren endast anger en bredd som är större än 100 000.
+Detta testfall syftar till att verifiera att ett felmeddelande genereras om användaren anger en bredd som är större än 100 000.
 
 **Förutsättningar:**
 
@@ -992,13 +992,13 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anv�
 
 ---
 &nbsp;  
-# TC4.15.0 Lägga till pussel med för stor höjd genererar felmeddelande
+# TC4.16.0 Lägga till pussel med för stor höjd genererar felmeddelande
 
 Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
 Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
-Detta testfall syftar till att verifiera att ett felmeddelande genereras om användaren endast anger en höjd som är större än 100 000.
+Detta testfall syftar till att verifiera att ett felmeddelande genereras om användaren anger en höjd som är större än 100 000.
 
 **Förutsättningar:**
 
@@ -1016,6 +1016,80 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anv�
 
 - När användaren klickar på ikonen för att lägga till pussel omdirigeras användaren till sidan för att lägga till pussel.
 - När användaren klickar på knappen "Lägg till pussel" visas felmeddelandet "Om höjd anges måste även bredd anges. Höjden får inte vara större än 100 000." ovanför knappen.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Testet genomfört med angiven titel: "Pussel 6"
+- Testet genomfört med angiven bredd: 40
+
+---
+&nbsp;  
+# TC4.17.0 Lägga till pussel med bredd som innehåller icke-nummer genererar felmeddelande
+
+Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att ett felmeddelande genereras om användaren anger en bredd som innehåller icke-nummer.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida.
+
+**Steg:**
+
+1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
+2. Ange en titel med 1-50 tecken i fältet "Titel*"
+3. Ange "1a" i fältet "Bredd"
+4. Ange ett tal mellan 1-100 000 i fältet "Höjd"
+5. Klicka på knappen "Lägg till pussel"
+
+**Förväntade resultat:**
+
+- När användaren klickar på ikonen för att lägga till pussel omdirigeras användaren till sidan för att lägga till pussel.
+- När användaren klickar på knappen "Lägg till pussel" visas felmeddelandet "Det angivna värdet för 'Bredd' är inte ett giltigt nummer." ovanför knappen.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+**Kommentarer:**
+
+- Testet genomfört med angivet användarnamn "a" och angivet lösenord "losenord10".
+- Testet genomfört med angiven titel: "Pussel 6"
+- Testet genomfört med angiven höjd: 50
+
+---
+&nbsp;  
+# TC4.18.0 Lägga till pussel med höjd som innehåller icke-nummer genererar felmeddelande
+
+Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att ett felmeddelande genereras om användaren anger en höjd som innehåller icke-nummer.
+
+**Förutsättningar:**
+
+- Användaren är inloggad och ser sin profilsida.
+
+**Steg:**
+
+1. Klicka på ikonen för att lägga till ett pussel, ett plustecken i högra hörnet under headern.
+2. Ange en titel med 1-50 tecken i fältet "Titel*"
+4. Ange ett tal mellan 1-100 000 i fältet "Bredd"
+4. Ange "1a" i fältet "Höjd"
+5. Klicka på knappen "Lägg till pussel"
+
+**Förväntade resultat:**
+
+- När användaren klickar på ikonen för att lägga till pussel omdirigeras användaren till sidan för att lägga till pussel.
+- När användaren klickar på knappen "Lägg till pussel" visas felmeddelandet "Det angivna värdet för 'Höjd' är inte ett giltigt nummer." ovanför knappen.
 
 **Testresultat:**
 
