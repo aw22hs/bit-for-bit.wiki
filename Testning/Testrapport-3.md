@@ -11,6 +11,10 @@
 | TC1.6.0 | 1/OK | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    |
 | TC1.7.0 | 1/OK | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    |
 | TC1.8.0 | 1/OK | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    |
+| TC2.1.0 | 1/OK | 0    | 0    | 0    | 0    | 1/OK | 0    | 0    | 0    | 0    |
+| TC2.2.0 | 1/OK | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    |
+| TC2.3.0 | 1/OK | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    |
+| TC3.1.0 | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 0    | 1/OK |
 
 # TC1.1.0 Skapa ett nytt användarkonto  
 Issue #2 - Användaren ska kunna skapa ett användarkonto och logga in
@@ -249,3 +253,116 @@ Detta testfall syftar till att verifiera att användaren inte kan skapa ett nytt
 **Testresultat:**
 
 - ✅ Test lyckat.
+
+---
+&nbsp;  
+# TC2.1.0 Logga in på konto
+
+Issue #2 - Användaren ska kunna skapa ett användarkonto och logga in
+Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att användaren framgångsrikt kan logga in på sitt konto genom att ange korrekta inloggningsuppgifter och utföra relevanta åtgärder i gränssnittet samt se sin egen profil med eventuella pussel.
+
+**Förutsättningar:**
+
+- Användaren har tidigare utfört TC1.1.0 och befinner sig på applikationens startsida.
+
+**Steg:**
+
+1. Ange användarnamn "a" och lösenord "losenord10".
+2. Klicka på "Login"-knappen.
+
+**Förväntade resultat:**
+
+- Användaren dirigeras till sin profilsida.
+- En header med titlen "Bit För Bit" visas längst upp i applikationen tillsammans med en ikon för att logga ut.
+- Under headern visas två knappar; en för att lägga till ett nytt pussel och en för att visa filter.
+- Om användaren inte har lagt upp några pussel tidigare visas texten "Inga pussel att visa" under headern.
+- Om användaren har lagt upp pussel tidigare visas detta/dessa i en rullista.
+
+**Testresultat:**
+
+- ✅ Test lyckade.
+
+**Kommentarer:**
+
+- Ibland behöver sidan laddas om för att användaren ska dirigeras till sidan för att välja grupp efter att användaren har klickat på "Logga in" trots att loggen visar att användaren är inloggad. Ibland måste användare manuellt lägga till "/my-puzzles" i URL-adressen då token finns sparad i webbläsaren, men användaren inte omdirigeras. Detta behöver undersökas mer.
+
+---
+&nbsp;  
+# TC2.2.0 Logga in med fel användarnamn genererar felmeddelande
+
+Issue #2 - Användaren ska kunna skapa ett användarkonto och logga in
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att användaren inte loggas in om fel användarnamn anges.
+
+**Förutsättningar:**
+
+- Se förutsättningar i TC2.1.0.
+
+**Steg:**
+
+1. Ange användarnamn "aa" och lösenord "losenord10".
+2. Klicka på "Logga in"-knappen.
+
+**Förväntade resultat:**
+
+- Felmeddelandet "Felaktiga uppgifter. Vänligen testa igen." visas under inloggningsformuläret.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+---
+&nbsp;  
+# TC2.3.0 Logga in med fel lösenord genererar felmeddelande
+
+Issue #2 - Användaren ska kunna skapa ett användarkonto och logga in
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att användaren inte loggas in om fel lösenord anges.
+
+**Förutsättningar:**
+
+- Se förutsättningar i TC2.1.0.
+
+**Steg:**
+
+1. Ange användarnamn "admin" och lösenord "losenord1".
+2. Klicka på "Logga in"-knappen.
+
+**Förväntade resultat:**
+
+- Felmeddelandet "Felaktiga uppgifter. Vänligen testa igen." visas under inloggningsformuläret.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
+---
+&nbsp;  
+# TC3.1.0 Logga ut från konto
+
+Issue #24 - Användaren ska kunna logga ut
+
+**Beskrivning:**
+Detta testfall syftar till att verifiera att användaren framgångsrikt kan logga ut från sitt konto genom att utföra relevanta åtgärder i gränssnittet.
+
+**Förutsättningar:**
+
+- Användaren är inloggad, TC2.1.0.
+
+**Steg:**
+
+1. Klicka på ikonen för utloggning uppe i det högra hörnet i headern.
+
+**Förväntade resultat:**
+
+- Användaren dirigeras till applikationens startsida.
+
+**Testresultat:**
+
+- ✅ Test lyckat.
+
