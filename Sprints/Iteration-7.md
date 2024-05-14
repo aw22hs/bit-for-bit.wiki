@@ -1,7 +1,7 @@
 ## **Sprint backlog v 20**  
 ### **Analys av föregående iteration.**  
-Under föregående två iterationer har mycket av arbetet gåt åt till att färdigställa slutresultatet och jobba på designen. Jag hann inte skriva en sprint backlog under den förrförra iterationen och slår därför ihop den sista tiden i detta dokument.  
-Det blev tydligt att jag inte skulle hinna implementera vän-funktionaliteten i applikationen och i samråd med min kund fick detta prioriteras bort. Istället har mer tid lagts och att försöka få till en fin design som är inbjudande och lekfull.
+Under föregående två iterationer har mycket av arbetet gått åt till att färdigställa slutresultatet och jobba på designen. Jag hann inte skriva en sprint backlog under den förrförra iterationen och slår därför ihop den sista tiden i detta dokument.  
+Det blev tydligt att jag inte skulle hinna implementera vän-funktionaliteten i applikationen och i samråd med min kund fick detta prioriteras bort. Istället har mer tid lagts på att försöka få till en fin design som är inbjudande och lekfull.
 
 ### Tidrapport
 
