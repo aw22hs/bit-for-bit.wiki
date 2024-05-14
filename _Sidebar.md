@@ -3,9 +3,8 @@
 ---
 #### Dokumentation
 - [Projektvision](Projektvision)
-- Arkitektur och systemdesgin
+- [Arkitektur och systemdesign](Arkitektur)
 - [Kravspecifikation](Kravspecifikation)
-- Ordlista
 
 #### Testning
 - Testspecifikation
