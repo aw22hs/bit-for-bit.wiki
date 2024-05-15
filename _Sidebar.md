@@ -11,6 +11,7 @@
 - [Testrapport 1](testrapport-1)
 - [Testrapport 2](testrapport-2)
 - [Testrapport 3](testrapport-3)
+- [Testrapport 4](testrapport-4)
 
 #### Sprint Backlogs
 - [Iteration 0](Iteration-0)
