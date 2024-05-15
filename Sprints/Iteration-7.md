@@ -16,8 +16,8 @@ Det blev tydligt att jag inte skulle hinna implementera vän-funktionaliteten i 
 | Lägg till filter | 4 |
 | Layout och design | 18 |
 | Testning | 10 |
-| Uppsats |  |
+| Uppsats | 14 |
 | Skapa sprint backlog | 1 |
-| **Total tid denna iteration** | **46** |
+| **Total tid denna iteration** | **60** |
 | Ackumulerad tid i projektet | 112 | 
-| **Tid totalt i projektet** | **158** |
+| **Tid totalt i projektet** | **172** |
