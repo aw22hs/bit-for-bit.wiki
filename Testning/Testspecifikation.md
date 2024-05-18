@@ -63,10 +63,10 @@ Matris för att visa vilka krav som täcks av vilka manuella testfall.
 | TC7.3.0  | | | | | X | | | | | |
 | TC7.4.0  | | | | | X | | | | | |
 | TC7.5.0  | | | | | X | | | | | |
-| NUMBER OF TESTS | 11 | 30 | 2 | 2 | 5 | 12 | 1 | 1 | 30 | 1 |
+| NUMBER OF TESTS | 11 | 30 | 2 | 2 |  | 12 | 1 | 1 | 30 | 1 |
 
 # TC1.1.0 Skapa ett nytt användarkonto  
-Issue #2 - Användaren ska kunna skapa ett användarkonto och logga in
+Issue [#2](https://github.com/aw22hs/bit-for-bit-backend/issues/2) - Användaren ska kunna skapa ett användarkonto och logga in
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att användaren kan skapa ett nytt konto genom att ange önskat användarnamn och önskat lösenord. Användarnamnet måste bestå av minst 1 och max 50 tecken. Lösenordet måste bestå av minst 10 och max 2 000 tecken.
@@ -96,7 +96,7 @@ Detta testfall syftar till att verifiera att användaren kan skapa ett nytt kont
 
 # TC1.2.0 Skapa ett nytt användarkonto med för kort användarnamn ger felmeddelande
 
-Issue #2 - Användaren ska kunna skapa ett användarkonto och logga in
+Issue [#2](https://github.com/aw22hs/bit-for-bit-backend/issues/2) - Användaren ska kunna skapa ett användarkonto och logga in
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att användaren inte kan skapa ett nytt konto genom att ange ett användarnamn kortare än 1 tecken.
@@ -120,7 +120,7 @@ Detta testfall syftar till att verifiera att användaren inte kan skapa ett nytt
 &nbsp;  
 # TC1.3.0 Skapa ett nytt användarkonto med för långt användarnamn ger felmeddelande
 
-Issue #2 - Användaren ska kunna skapa ett användarkonto och logga in
+Issue [#2](https://github.com/aw22hs/bit-for-bit-backend/issues/2) - Användaren ska kunna skapa ett användarkonto och logga in
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att användaren inte kan skapa ett nytt konto genom att ange ett användarnamn längre än 50 tecken.
@@ -144,7 +144,7 @@ Detta testfall syftar till att verifiera att användaren inte kan skapa ett nytt
 &nbsp;  
 # TC1.4.0 Skapa ett nytt användarkonto med för kort lösenord ger felmeddelande
 
-Issue #2 - Användaren ska kunna skapa ett användarkonto och logga in
+Issue [#2](https://github.com/aw22hs/bit-for-bit-backend/issues/2) - Användaren ska kunna skapa ett användarkonto och logga in
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att användaren inte kan skapa ett nytt konto genom att ange ett lösenord kortare än 10 tecken.
@@ -169,7 +169,7 @@ Detta testfall syftar till att verifiera att användaren inte kan skapa ett nytt
 &nbsp;  
 # TC1.5.0 Skapa ett nytt användarkonto med för långt lösenord ger felmeddelande
 
-Issue #2 - Användaren ska kunna skapa ett användarkonto och logga in
+Issue [#2](https://github.com/aw22hs/bit-for-bit-backend/issues/2) - Användaren ska kunna skapa ett användarkonto och logga in
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att användaren inte kan skapa ett nytt konto genom att ange ett lösenord längre än 2 000 tecken.
@@ -193,7 +193,7 @@ Detta testfall syftar till att verifiera att användaren inte kan skapa ett nytt
 &nbsp;  
 # TC1.6.0 Skapa ett nytt användarkonto utan användarnamn och lösenord ger felmeddelande
 
-Issue #2 - Användaren ska kunna skapa ett användarkonto och logga in
+Issue [#2](https://github.com/aw22hs/bit-for-bit-backend/issues/2) - Användaren ska kunna skapa ett användarkonto och logga in
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att användaren inte kan skapa ett nytt konto utan att ange ett användarnamn och ett lösenord.
@@ -217,7 +217,7 @@ Detta testfall syftar till att verifiera att användaren inte kan skapa ett nytt
 &nbsp;  
 # TC1.7.0 Skapa ett nytt användarkonto med upptaget användarnamn ger felmeddelande
 
-Issue #2 - Användaren ska kunna skapa ett användarkonto och logga in
+Issue [#2](https://github.com/aw22hs/bit-for-bit-backend/issues/2) - Användaren ska kunna skapa ett användarkonto och logga in
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att användaren inte kan skapa ett nytt konto med att användarnamn som redan är upptaget.
@@ -242,7 +242,7 @@ Detta testfall syftar till att verifiera att användaren inte kan skapa ett nytt
 
 # TC1.8.0 Skapa ett nytt användarkonto med missmatchande lösenord ger felmeddelande
 
-Issue #2 - Användaren ska kunna skapa ett användarkonto och logga in
+Issue [#2](https://github.com/aw22hs/bit-for-bit-backend/issues/2) - Användaren ska kunna skapa ett användarkonto och logga in
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att användaren inte kan skapa ett nytt konto när de två angivna lösenorden inte är identiska.
@@ -262,8 +262,8 @@ Detta testfall syftar till att verifiera att användaren inte kan skapa ett nytt
 &nbsp;  
 # TC2.1.0 Logga in på konto
 
-Issue #2 - Användaren ska kunna skapa ett användarkonto och logga in  
-Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel
+Issue [#2](https://github.com/aw22hs/bit-for-bit-backend/issues/2) - Användaren ska kunna skapa ett användarkonto och logga in  
+Issue [#9](https://github.com/aw22hs/bit-for-bit-backend/issues/9) - Användaren ska ha en egen profil där den kan se alla sina egna pussel
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att användaren framgångsrikt kan logga in på sitt konto genom att ange korrekta inloggningsuppgifter och utföra relevanta åtgärder i gränssnittet samt se sin egen profil med eventuella pussel.
@@ -293,7 +293,7 @@ Detta testfall syftar till att verifiera att användaren framgångsrikt kan logg
 &nbsp;  
 # TC2.2.0 Logga in med fel användarnamn genererar felmeddelande
 
-Issue #2 - Användaren ska kunna skapa ett användarkonto och logga in
+Issue [#2](https://github.com/aw22hs/bit-for-bit-backend/issues/2) - Användaren ska kunna skapa ett användarkonto och logga in
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att användaren inte loggas in om fel användarnamn anges.
@@ -315,7 +315,7 @@ Detta testfall syftar till att verifiera att användaren inte loggas in om fel a
 &nbsp;  
 # TC2.3.0 Logga in med fel lösenord genererar felmeddelande
 
-Issue #2 - Användaren ska kunna skapa ett användarkonto och logga in
+Issue [#2](https://github.com/aw22hs/bit-for-bit-backend/issues/2) - Användaren ska kunna skapa ett användarkonto och logga in
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att användaren inte loggas in om fel lösenord anges.
@@ -337,7 +337,7 @@ Detta testfall syftar till att verifiera att användaren inte loggas in om fel l
 &nbsp;  
 # TC3.1.0 Logga ut från konto
 
-Issue #24 - Användaren ska kunna logga ut
+Issue [#24](https://github.com/aw22hs/bit-for-bit-backend/issues/24) - Användaren ska kunna logga ut
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att användaren framgångsrikt kan logga ut från sitt konto genom att utföra relevanta åtgärder i gränssnittet.
@@ -358,9 +358,9 @@ Detta testfall syftar till att verifiera att användaren framgångsrikt kan logg
 &nbsp;  
 # TC4.1.0 Lägga till pussel med endast titel
 
-Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
-Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+Issue [#3](https://github.com/aw22hs/bit-for-bit-backend/issues/3) - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue [#9](https://github.com/aw22hs/bit-for-bit-backend/issues/9) - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
+Issue [#22](https://github.com/aw22hs/bit-for-bit-backend/issues/22) - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att användaren framgångsrikt kan lägga till ett pussel genom att utföra relevanta åtgärder i gränssnittet.
@@ -385,10 +385,10 @@ Detta testfall syftar till att verifiera att användaren framgångsrikt kan läg
 &nbsp;  
 # TC4.2.0 Lägga till pussel med bild
 
-Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #5 - Användaren ska kunna lägga upp egna bilder på pusslet  
-Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
-Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+Issue [#3](https://github.com/aw22hs/bit-for-bit-backend/issues/3) - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue [#5](https://github.com/aw22hs/bit-for-bit-backend/issues/5) - Användaren ska kunna lägga upp egna bilder på pusslet  
+Issue [#9](https://github.com/aw22hs/bit-for-bit-backend/issues/9) - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
+Issue [#22](https://github.com/aw22hs/bit-for-bit-backend/issues/22) - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att användaren framgångsrikt kan lägga till ett pussel med bild (och titel) genom att utföra relevanta åtgärder i gränssnittet.
@@ -414,8 +414,8 @@ Detta testfall syftar till att verifiera att användaren framgångsrikt kan läg
 &nbsp;  
 # TC4.3.0 Lägga till pussel utan titel genererar felmeddelande
 
-Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+Issue [#3](https://github.com/aw22hs/bit-for-bit-backend/issues/3) - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue [#22](https://github.com/aw22hs/bit-for-bit-backend/issues/22) - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att ett felmeddelande genereras om användaren försöker lägga till ett pussel utan titel.
@@ -439,8 +439,8 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anv�
 &nbsp;  
 # TC4.4.0 Lägga till pussel med för lång titel genererar felmeddelande
 
-Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+Issue [#3](https://github.com/aw22hs/bit-for-bit-backend/issues/3) - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue [#22](https://github.com/aw22hs/bit-for-bit-backend/issues/22) - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att ett felmeddelande genereras om användaren försöker lägga till ett pussel med en titel längre än 50 tecken.
@@ -465,9 +465,9 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anv�
 &nbsp;  
 # TC4.5.0 Lägga till pussel med antal bitar
 
-Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
-Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+Issue [#3](https://github.com/aw22hs/bit-for-bit-backend/issues/3) - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue [#9](https://github.com/aw22hs/bit-for-bit-backend/issues/9) - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
+Issue [#22](https://github.com/aw22hs/bit-for-bit-backend/issues/22) - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att användaren framgångsrikt kan lägga till ett pussel med antal bitar angivna (och titel) genom att utföra relevanta åtgärder i gränssnittet.
@@ -494,9 +494,9 @@ Detta testfall syftar till att verifiera att användaren framgångsrikt kan läg
 &nbsp;  
 # TC4.6.0 Lägga till pussel med saknade bitar
 
-Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
-Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+Issue [#3](https://github.com/aw22hs/bit-for-bit-backend/issues/3) - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue [#9](https://github.com/aw22hs/bit-for-bit-backend/issues/9) - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
+Issue [#22](https://github.com/aw22hs/bit-for-bit-backend/issues/22) - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att användaren framgångsrikt kan lägga till ett pussel med antal bitar angivna samt antal saknade bitar (och titel) genom att utföra relevanta åtgärder i gränssnittet.
@@ -526,8 +526,8 @@ Detta testfall syftar till att verifiera att användaren framgångsrikt kan läg
 &nbsp;  
 # TC4.7.0 Lägga till pussel med fler antal saknade bitar än antal bitar i pusslet genererar felmeddelande
 
-Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+Issue [#3](https://github.com/aw22hs/bit-for-bit-backend/issues/3) - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue [#22](https://github.com/aw22hs/bit-for-bit-backend/issues/22) - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att ett felmeddelande genereras om antal bitar som saknas är fler än antal bitar i pusslet.
@@ -556,8 +556,8 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anta
 &nbsp;  
 # TC4.8.0 Lägga till pussel med en pusselbit genererar felmeddelande
 
-Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+Issue [#3](https://github.com/aw22hs/bit-for-bit-backend/issues/3) - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue [#22](https://github.com/aw22hs/bit-for-bit-backend/issues/22) - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att ett felmeddelande genereras om antal bitar i pusslet är 1.
@@ -583,8 +583,8 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anta
 &nbsp;  
 # TC4.9.0 Lägga till pussel markerat som inkomplett utan saknade bitar genererar felmeddelande
 
-Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+Issue [#3](https://github.com/aw22hs/bit-for-bit-backend/issues/3) - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue [#22](https://github.com/aw22hs/bit-for-bit-backend/issues/22) - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att ett felmeddelande genereras om antal bitar i pusslet är 1.
@@ -611,8 +611,8 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anta
 &nbsp;  
 # TC4.10.0 Lägga till pussel med icke-nummer i "Antal bitar" genererar felmeddelande
 
-Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+Issue [#3](https://github.com/aw22hs/bit-for-bit-backend/issues/3) - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue [#22](https://github.com/aw22hs/bit-for-bit-backend/issues/22) - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att ett felmeddelande genereras om fältet "Antal bitar" innehåller något annat tecken än siffror.
@@ -638,8 +638,8 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om fäl
 &nbsp;  
 # TC4.11.0 Lägga till pussel med icke-nummer i "Antal saknade bitar" genererar felmeddelande
 
-Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+Issue [#3](https://github.com/aw22hs/bit-for-bit-backend/issues/3) - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue [#22](https://github.com/aw22hs/bit-for-bit-backend/issues/22) - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att ett felmeddelande genereras om fältet "Antal saknade bitar" innehåller något annat tecken än siffror.
@@ -667,9 +667,9 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om fäl
 &nbsp;  
 # TC4.12.0 Lägga till pussel med bredd och höjd
 
-Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
-Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+Issue [#3](https://github.com/aw22hs/bit-for-bit-backend/issues/3) - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue [#9](https://github.com/aw22hs/bit-for-bit-backend/issues/9) - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
+Issue [#22](https://github.com/aw22hs/bit-for-bit-backend/issues/22) - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att användaren kan lägga till ett pussel med bred och höjd (och titel) genom att utföra relevanta åtgärder i gränssnittet.
@@ -697,8 +697,8 @@ Detta testfall syftar till att verifiera att användaren kan lägga till ett pus
 &nbsp;  
 # TC4.13.0 Lägga till pussel med bredd (utan höjd) genererar felmeddelande
 
-Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+Issue [#3](https://github.com/aw22hs/bit-for-bit-backend/issues/3) - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue [#22](https://github.com/aw22hs/bit-for-bit-backend/issues/22) - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att ett felmeddelande genereras om användaren endast anger bredd utan höjd.
@@ -723,8 +723,8 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anv�
 &nbsp;  
 # TC4.14.0 Lägga till pussel med höjd (utan bredd) genererar felmeddelande
 
-Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+Issue [#3](https://github.com/aw22hs/bit-for-bit-backend/issues/3) - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue [#22](https://github.com/aw22hs/bit-for-bit-backend/issues/22) - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att ett felmeddelande genereras om användaren endast anger höjd utan bredd.
@@ -749,8 +749,8 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anv�
 &nbsp;  
 # TC4.15.0 Lägga till pussel med för stor bredd genererar felmeddelande
 
-Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+Issue [#3](https://github.com/aw22hs/bit-for-bit-backend/issues/3) - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue [#22](https://github.com/aw22hs/bit-for-bit-backend/issues/22) - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att ett felmeddelande genereras om användaren anger en bredd som är större än 100 000.
@@ -776,8 +776,8 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anv�
 &nbsp;  
 # TC4.16.0 Lägga till pussel med för stor höjd genererar felmeddelande
 
-Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+Issue [#3](https://github.com/aw22hs/bit-for-bit-backend/issues/3) - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue [#22](https://github.com/aw22hs/bit-for-bit-backend/issues/22) - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att ett felmeddelande genereras om användaren anger en höjd som är större än 100 000.
@@ -803,8 +803,8 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anv�
 &nbsp;  
 # TC4.17.0 Lägga till pussel med bredd som innehåller icke-nummer genererar felmeddelande
 
-Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+Issue [#3](https://github.com/aw22hs/bit-for-bit-backend/issues/3) - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue [#22](https://github.com/aw22hs/bit-for-bit-backend/issues/22) - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att ett felmeddelande genereras om användaren anger en bredd som innehåller icke-nummer.
@@ -830,8 +830,8 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anv�
 &nbsp;  
 # TC4.18.0 Lägga till pussel med höjd som innehåller icke-nummer genererar felmeddelande
 
-Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+Issue [#3](https://github.com/aw22hs/bit-for-bit-backend/issues/3) - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue [#22](https://github.com/aw22hs/bit-for-bit-backend/issues/22) - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att ett felmeddelande genereras om användaren anger en höjd som innehåller icke-nummer.
@@ -857,9 +857,9 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anv�
 &nbsp;  
 # TC4.19.0 Lägga till pussel med tillverkare
 
-Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
-Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+Issue [#3](https://github.com/aw22hs/bit-for-bit-backend/issues/3) - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue [#9](https://github.com/aw22hs/bit-for-bit-backend/issues/9) - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
+Issue [#22](https://github.com/aw22hs/bit-for-bit-backend/issues/22) - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att användaren kan lägga till ett pussel med tillverkare (och titel) genom att utföra relevanta åtgärder i gränssnittet.
@@ -885,8 +885,8 @@ Detta testfall syftar till att verifiera att användaren kan lägga till ett pus
 &nbsp;  
 # TC4.20.0 Lägga till pussel med tillverkare med för långt namn genererar felmeddelande
 
-Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+Issue [#3](https://github.com/aw22hs/bit-for-bit-backend/issues/3) - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue [#22](https://github.com/aw22hs/bit-for-bit-backend/issues/22) - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att ett felmeddelande genereras om användaren försöker lägga till en tillverkare med fler än 50 tecken.
@@ -911,9 +911,9 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anv�
 &nbsp;  
 # TC4.21.0 Lägga till pussel med "Senast lagt"-datum
 
-Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
-Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+Issue [#3](https://github.com/aw22hs/bit-for-bit-backend/issues/3) - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue [#9](https://github.com/aw22hs/bit-for-bit-backend/issues/9) - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
+Issue [#22](https://github.com/aw22hs/bit-for-bit-backend/issues/22) - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
 Detta testfall syftar till att användaren kan lägga till ett pussel med "Senast lagt"-datum (och titel) genom att utföra relevanta åtgärder i gränssnittet.
@@ -940,9 +940,9 @@ Detta testfall syftar till att användaren kan lägga till ett pussel med "Senas
 &nbsp;  
 # TC4.22.0 Lägga till pussel med förvaringsplats
 
-Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
-Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+Issue [#3](https://github.com/aw22hs/bit-for-bit-backend/issues/3) - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue [#9](https://github.com/aw22hs/bit-for-bit-backend/issues/9) - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
+Issue [#22](https://github.com/aw22hs/bit-for-bit-backend/issues/22) - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att användaren kan lägga till ett pussel med angiven tillverkare (och titel) genom att utföra relevanta åtgärder i gränssnittet.
@@ -968,8 +968,8 @@ Detta testfall syftar till att verifiera att användaren kan lägga till ett pus
 &nbsp;  
 # TC4.23.0 Lägga till pussel med förvaringsplats med för många tecken genererar felmeddelande
 
-Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+Issue [#3](https://github.com/aw22hs/bit-for-bit-backend/issues/3) - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue [#22](https://github.com/aw22hs/bit-for-bit-backend/issues/22) - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att ett felmeddelande genereras om användaren försöker lägga till en förvaringsplats med fler än 100 tecken.
@@ -994,9 +994,9 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anv�
 &nbsp;  
 # TC4.24.0 Lägga till pussel med privat anteckning
 
-Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
-Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+Issue [#3](https://github.com/aw22hs/bit-for-bit-backend/issues/3) - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue [#9](https://github.com/aw22hs/bit-for-bit-backend/issues/9) - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
+Issue [#22](https://github.com/aw22hs/bit-for-bit-backend/issues/22) - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att användaren kan lägga till ett pussel med en privat anteckning (och titel) genom att utföra relevanta åtgärder i gränssnittet.
@@ -1022,8 +1022,8 @@ Detta testfall syftar till att verifiera att användaren kan lägga till ett pus
 &nbsp;  
 # TC4.25.0 Lägga till pussel med för lång privat anteckning genererar felmeddelande
 
-Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+Issue [#3](https://github.com/aw22hs/bit-for-bit-backend/issues/3) - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue [#22](https://github.com/aw22hs/bit-for-bit-backend/issues/22) - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att ett felmeddelande genereras om användaren försöker lägga till en privat anteckning med fler än 1 000 tecken.
@@ -1048,9 +1048,9 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anv�
 &nbsp;  
 # TC4.26.0 Lägga till pussel med delad anteckning
 
-Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
-Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+Issue [#3](https://github.com/aw22hs/bit-for-bit-backend/issues/3) - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue [#9](https://github.com/aw22hs/bit-for-bit-backend/issues/9) - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
+Issue [#22](https://github.com/aw22hs/bit-for-bit-backend/issues/22) - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att användaren kan lägga till ett pussel med en delad anteckning (och titel) genom att utföra relevanta åtgärder i gränssnittet.
@@ -1076,8 +1076,8 @@ Detta testfall syftar till att verifiera att användaren kan lägga till ett pus
 &nbsp;  
 # TC4.27.0 Lägga till pussel med för lång delad anteckning genererar felmeddelande
 
-Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+Issue [#3](https://github.com/aw22hs/bit-for-bit-backend/issues/3) - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue [#22](https://github.com/aw22hs/bit-for-bit-backend/issues/22) - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att ett felmeddelande genereras om användaren försöker lägga till en delad anteckning med fler än 1 000 tecken.
@@ -1102,10 +1102,10 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anv�
 &nbsp;  
 # TC4.28.0 Lägga till pussel som är utlånat
 
-Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #6 - Användaren ska kunna ange att ett pussel är utlånat  
-Issue #9 - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
-Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+Issue [#3](https://github.com/aw22hs/bit-for-bit-backend/issues/3) - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue [#6](https://github.com/aw22hs/bit-for-bit-backend/issues/6) - Användaren ska kunna ange att ett pussel är utlånat  
+Issue [#9](https://github.com/aw22hs/bit-for-bit-backend/issues/9) - Användaren ska ha en egen profil där den kan se alla sina egna pussel  
+Issue [#22](https://github.com/aw22hs/bit-for-bit-backend/issues/22) - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att användaren kan lägga till ett pussel som är utlånat (och har en titel) genom att utföra relevanta åtgärder i gränssnittet.
@@ -1132,8 +1132,8 @@ Detta testfall syftar till att verifiera att användaren kan lägga till ett pus
 &nbsp;  
 # TC4.29.0 Lägga till pussel med för många tecken i "Utlånat till" genererar felmeddelande
 
-Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+Issue [#3](https://github.com/aw22hs/bit-for-bit-backend/issues/3) - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue [#22](https://github.com/aw22hs/bit-for-bit-backend/issues/22) - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att ett felmeddelande genereras om användaren försöker lägga till en sträng med fler än 50 tecken i fältet "Utlånat till".
@@ -1158,8 +1158,8 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anv�
 &nbsp;  
 # TC4.30.0 Lägga till pussel utan att ange "Utlånat till" genererar felmeddelande
 
-Issue #3 - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
-Issue #22 - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
+Issue [#3](https://github.com/aw22hs/bit-for-bit-backend/issues/3) - I applikationen ska användare kunna spara information om sina pussel som en typ av lagerföring/register över de pussel användaren äger  
+Issue [#22](https://github.com/aw22hs/bit-for-bit-backend/issues/22) - Användaren ska själv kunna lägga till ett nytt pussel i sin profil
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att ett felmeddelande genereras om användaren försöker lägga till ett pussel och har bockat i "Är utlånat", men lämnat fältet "Utlånat till" tomt.
@@ -1184,7 +1184,7 @@ Detta testfall syftar till att verifiera att ett felmeddelande genereras om anv�
 &nbsp;  
 # TC5.1.0 Ta bort pussel
 
-Issue #15 - Användaren ska kunna ta bort pussel från sina ägda pussel  
+Issue [#15](https://github.com/aw22hs/bit-for-bit-backend/issues/15) - Användaren ska kunna ta bort pussel från sina ägda pussel  
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att användaren kan ta bort ett registrerat pussel.
@@ -1209,9 +1209,9 @@ Detta testfall syftar till att verifiera att användaren kan ta bort ett registr
 &nbsp;  
 # TC6.1.0 Ändra information om pussel
 
-Issue #5 - Användaren ska kunna lägga upp egna bilder på pusslet  
-Issue #6 - Användaren ska kunna ange att ett pussel är utlånat  
-Issue #16 - Användare ska kunna ändra information om pusslet efter att det har sparats på användarens profil  
+Issue [#5](https://github.com/aw22hs/bit-for-bit-backend/issues/5) - Användaren ska kunna lägga upp egna bilder på pusslet  
+Issue [#6](https://github.com/aw22hs/bit-for-bit-backend/issues/6) - Användaren ska kunna ange att ett pussel är utlånat  
+Issue [#16](https://github.com/aw22hs/bit-for-bit-backend/issues/16) - Användare ska kunna ändra information om pusslet efter att det har sparats på användarens profil  
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att användaren kan uppdatera information om ett pussel som redan har registrerats.
@@ -1237,7 +1237,7 @@ Detta testfall syftar till att verifiera att användaren kan uppdatera informati
 &nbsp;  
 # TC7.1.0 Filtrera fram utlånade pussel
 
-Issue #8 - Användaren ska kunna sortera och filtrera sina pussel enligt olika egenskaper  
+Issue [#8](https://github.com/aw22hs/bit-for-bit-backend/issues/8) - Användaren ska kunna sortera och filtrera sina pussel enligt olika egenskaper  
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att användaren kan filtrera fram endast de pussel som är utlånade.
@@ -1266,7 +1266,7 @@ Detta testfall syftar till att verifiera att användaren kan filtrera fram endas
 &nbsp;  
 # TC7.2.0 Filtrera fram icke-utlånade pussel
 
-Issue #8 - Användaren ska kunna sortera och filtrera sina pussel enligt olika egenskaper  
+Issue [#8](https://github.com/aw22hs/bit-for-bit-backend/issues/8) - Användaren ska kunna sortera och filtrera sina pussel enligt olika egenskaper  
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att användaren kan filtrera fram endast de pussel som inte är utlånade.
@@ -1295,7 +1295,7 @@ Detta testfall syftar till att verifiera att användaren kan filtrera fram endas
 &nbsp;  
 # TC7.3.0 Filtrera fram pussel på antal bitar
 
-Issue #8 - Användaren ska kunna sortera och filtrera sina pussel enligt olika egenskaper  
+Issue [#8](https://github.com/aw22hs/bit-for-bit-backend/issues/8) - Användaren ska kunna sortera och filtrera sina pussel enligt olika egenskaper  
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att användaren kan filtrera fram endast de pussel som har ett visst antal bitar.
@@ -1324,7 +1324,7 @@ Detta testfall syftar till att verifiera att användaren kan filtrera fram endas
 &nbsp;  
 # TC7.4.0 Filtrera fram pussel på antal bitar med flera alternativ
 
-Issue #8 - Användaren ska kunna sortera och filtrera sina pussel enligt olika egenskaper  
+Issue [#8](https://github.com/aw22hs/bit-for-bit-backend/issues/8) - Användaren ska kunna sortera och filtrera sina pussel enligt olika egenskaper  
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att användaren kan filtrera fram endast de pussel som har ett visst antal bitar och ange flera alternativ.
@@ -1353,7 +1353,7 @@ Detta testfall syftar till att verifiera att användaren kan filtrera fram endas
 &nbsp;  
 # TC7.5.0 Filtrera fram utlånade pussel på antal bitar med flera alternativ
 
-Issue #8 - Användaren ska kunna sortera och filtrera sina pussel enligt olika egenskaper  
+Issue [#8](https://github.com/aw22hs/bit-for-bit-backend/issues/8) - Användaren ska kunna sortera och filtrera sina pussel enligt olika egenskaper  
 
 **Beskrivning:**
 Detta testfall syftar till att verifiera att användaren kan filtrera fram endast de pussel som har ett visst antal bitar och ange flera alternativ samt filtrera fram vilka av dessa som är utlånade samtidigt.
