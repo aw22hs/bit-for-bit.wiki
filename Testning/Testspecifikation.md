@@ -63,7 +63,7 @@ Matris för att visa vilka krav som täcks av vilka manuella testfall.
 | TC7.3.0  | | | | | X | | | | | |
 | TC7.4.0  | | | | | X | | | | | |
 | TC7.5.0  | | | | | X | | | | | |
-| NUMBER OF TESTS | 11 | 30 | 2 | 2 | 4 | 12 | 1 | 1 | 30 | 1 |
+| NUMBER OF TESTS | 11 | 30 | 2 | 2 | 5 | 12 | 1 | 1 | 30 | 1 |
 
 # TC1.1.0 Skapa ett nytt användarkonto  
 Issue #2 - Användaren ska kunna skapa ett användarkonto och logga in
