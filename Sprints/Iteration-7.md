@@ -12,13 +12,14 @@ Det blev tydligt att jag inte skulle hinna implementera vän-funktionaliteten i 
 | Standup | 2 |
 | Handledning | 2 |
 | Errorhantering | 6 |
-| Bughantering | 3 |
+| Bugghantering | 3 |
 | Lägg till filter | 4 |
 | Layout och design | 18 |
-| Uppdatering av kod | 6 |
+| Uppdatering av kod | 12 |
 | Testning | 10 |
 | Uppsats | 25 |
+| Opponering | 1 |
 | Skapa sprint backlog | 1 |
-| **Total tid denna iteration** | **81** |
+| **Total tid denna iteration** | **88** |
 | Ackumulerad tid i projektet | 112 | 
-| **Tid totalt i projektet** | **193** |
+| **Tid totalt i projektet** | **200** |
